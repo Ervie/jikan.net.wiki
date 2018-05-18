@@ -23,7 +23,7 @@ Then restore dependencies:
 
 ## Initialization
 
-To bea ble to call requests, `Jikan' object has to be initialized first.
+To be able to call requests, `Jikan' object has to be initialized first. For more reference, see <a href="../Jikan-Class">Jikan Class</a>.
 
 ### C#
 
@@ -41,3 +41,17 @@ Dim jikan As Jikan
 jikan = New Jikan(True)
 ```
 
+Jikan.net can be also registered for dependency injection:
+
+### Autofac
+
+```csharp
+builder.RegisterType<Jikan>().As<IJikan>();
+```
+
+### Microsoft.Extensions
+
+```csharp
+var services = new ServiceCollection()
+    .AddSingleton<Jikan>();
+```
