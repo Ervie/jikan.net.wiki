@@ -5,6 +5,7 @@
 ## Methods
 
 <a href="GetAnime">GetAnime</a>
+
 <a href="GetManga">GetManga</a>
 
 ## Schema
