@@ -109,7 +109,7 @@ Anime's score on MyAnimeList up to 2 decimal places.
 Number of people the anime has been scored by.
 </td></tr><tr><td>ScoreStats</td><td>
 Number of users who added anime to their lists.
-</td></tr><tr><td>Source</td><td>
+</td><td>Requires "Stats" extension</td></tr><tr><td>Source</td><td>
 Anime source (e .g. "Manga" or "Original").
 </td></tr><tr><td>Staff</td><td>
 Anime's staff collection with basic information.
