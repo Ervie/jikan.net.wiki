@@ -56,9 +56,9 @@ Return list of top manga.
 Return list of top manga.
 </td></tr><tr><td><a href="">GetMangaTop(Int32, TopMangaExtension)</a></td><td>
 Return list of top manga.
-</td></tr><tr><td><a href="">GetPerson(Int64)</a></td><td>
+</td></tr><tr><td><a href="GetPerson">GetPerson(Int64)</a></td><td>
 Return person with given MAL id.
-</td></tr><tr><td><a href="">GetPerson(Int64, PersonExtension)</a></td><td>
+</td></tr><tr><td><a href="GetPerson">GetPerson(Int64, PersonExtension)</a></td><td>
 Return person with given MAL id.
 </td></tr><tr><td><a href="">GetSchedule</a></td><td>
 Return current season schedule.
