@@ -4,9 +4,9 @@ Welcome to the jikan.net wiki!
 
 ## Available methods
 
-<a href="../GetAnime">GetAnime</a>
+<a href="GetAnime">GetAnime</a>
 
-<a href="../GetManga">GetManga</a>
+<a href="GetManga">GetManga</a>
 
 ## Quick Start
 
