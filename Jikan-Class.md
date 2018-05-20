@@ -40,9 +40,9 @@ Return list of top anime.
 Return list of top anime.
 </td></tr><tr><td><a href="">GetAnimeTop(Int32, TopAnimeExtension)</a></td><td>
 Return list of top anime.
-</td></tr><tr><td><a href="">GetCharacter(Int64)</a></td><td>
+</td></tr><tr><td><a href="Getcharacter">GetCharacter(Int64)</a></td><td>
 Return character with given MAL id.
-</td></tr><tr><td><a href="">GetCharacter(Int64, CharacterExtension)</a></td><td>
+</td></tr><tr><td><a href="Getcharacter">GetCharacter(Int64, CharacterExtension)</a></td><td>
 Return character with given MAL id.
 </td></tr><tr></tr><tr><td><a href="GetManga">GetManga(Int64)</a></td><td>
 Return manga with given MAL id.
