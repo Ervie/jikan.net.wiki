@@ -28,9 +28,9 @@ The <a href="96a3cb75-b1a5-590f-eae3-de9d5a40f67b">Jikan</a> type exposes the fo
 
 ## Methods
 
- <table><tr><th>Name</th><th>Description</th></tr><tr></tr><tr><td><a href="">GetAnime(Int64)</a></td><td>
+ <table><tr><th>Name</th><th>Description</th></tr><tr></tr><tr><td><a href="../GetAnime">GetAnime(Int64)</a></td><td>
 Return anime with given MAL id.
-</td></tr><tr><td><a href="">GetAnime(Int64, AnimeExtension)</a></td><td>
+</td></tr><tr><td><a href="../GetAnime">GetAnime(Int64, AnimeExtension)</a></td><td>
 Return anime with given MAL id.
 </td></tr><tr><td><a href="">GetAnimeTop()</a></td><td>
 Return list of top anime.
@@ -44,9 +44,9 @@ Return list of top anime.
 Return character with given MAL id.
 </td></tr><tr><td><a href="">GetCharacter(Int64, CharacterExtension)</a></td><td>
 Return character with given MAL id.
-</td></tr><tr></tr><tr><td><a href="">GetManga(Int64)</a></td><td>
+</td></tr><tr></tr><tr><td><a href="../GetManga">GetManga(Int64)</a></td><td>
 Return manga with given MAL id.
-</td></tr><tr><td><a href="">GetManga(Int64, MangaExtension)</a></td><td>
+</td></tr><tr><td><a href="../GetManga">GetManga(Int64, MangaExtension)</a></td><td>
 Return manga with given MAL id.
 </td></tr><tr><td><a href="">GetMangaTop()</a></td><td>
 Return list of top manga.
