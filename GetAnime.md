@@ -31,9 +31,9 @@ IJikan jikan = new Jikan(true);
 Anime cowboyBebop = jikan.GetAnime(1, AnimeExtension.Episodes).Result;
 
 foreach (var cowboyBebop in bebop.EpisodeCollection)
-	{
-		System.Console.WriteLine(episode.Title);
-	}
+{
+	System.Console.WriteLine(episode.Title);
+}
 ```
 
 ## Anime Object Properties
