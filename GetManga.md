@@ -1,4 +1,46 @@
- <table><tr><th>Name</th><th>Description</th></tr><tr><td>Authors</td><td>
+## GetManga
+
+Return manga with given MAL id. This method parses item data by ID from ``https://myanimelist.net/manga/{id}``
+
+### Usage
+
+```csharp
+// Initialize JikanWrapper
+IJikan jikan = new Jikan(true);
+// Send request for "Berserk" manga
+Manga berserkManga = jikan.GetManga(2).Result;
+
+// Output -> "Berserk"
+Console.WriteLine(berserkManga.Title);
+// Output -> "Publishing"
+Console.WriteLine(berserkManga.Status);
+```
+
+### Extensions
+
+For specific information from MyAnimeList, user can enter MangaExtension enumeration as second parameter. Possible options are following:
+
+ <table><tr><th> </th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:JikanDotNet.MangaExtension.None">**None**</td><td>0</td><td>Basic extension, no extra data.</td></tr><tr><td /><td target="F:JikanDotNet.MangaExtension.Characters">**Characters**</td><td>1</td><td>Characters extension, return list of basic information about characters apeearing in the manga.</td></tr><tr><td /><td target="F:JikanDotNet.MangaExtension.Pictures">**Pictures**</td><td>2</td><td>Pictures extension, return extra images of manga.</td></tr><tr><td /><td target="F:JikanDotNet.MangaExtension.Stats">**Stats**</td><td>3</td><td>Statistics extension, return exact information about status and scores of manga among users.</td></tr><tr><td /><td target="F:JikanDotNet.MangaExtension.News">**News**</td><td>4</td><td>News extension, return basic information about all news related to manga.</td></tr><tr><td /><td target="F:JikanDotNet.MangaExtension.Forum">**Forum**</td><td>5</td><td>Forum extension, return basic information about all forum topics related to manga.</td></tr><tr><td /><td target="F:JikanDotNet.MangaExtension.MoreInfo">**MoreInfo**</td><td>6</td><td>More info extension, return extra information stored in "more info" tab of manga.</td></tr></table> 
+ 
+```csharp
+// Initialize JikanWrapper
+IJikan jikan = new Jikan(true);
+// Send request for "Monster" manga
+Manga monster = Task.Run(() => jikan.GetManga(1, MangaExtension.News)).Result;
+
+// Output -> "11"
+System.Console.WriteLine(monster.News.Count)
+
+// Write every news' author on output
+foreach (var news in monster.News)
+{
+	System.Console.WriteLine(news.Author);
+}
+```
+
+## Manga Object Properties
+
+<table><tr><th>Name</th><th>Description</th></tr><tr><td>Authors</td><td>
 Manga's authors numerically indexed with array values.
 </td></tr><tr><td>Background</td><td>
 Manga's background info. Return null if don't have any.
@@ -22,7 +64,7 @@ Manga's image URL
 Manga's canonical link.
 </td></tr><tr><td>MalId</td><td>
 ID associated with MyAnimeList.
-</td></tr><tr><td>>Members</td><td>
+</td></tr><tr><td>Members</td><td>
 Manga members count on MyAnimeList.
 </td></tr><tr><td>MoreInfo</td><td>
 Extra information stored in "more info" tab.
