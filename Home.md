@@ -6,6 +6,8 @@ Welcome to the jikan.net wiki!
 
 <a href="GetAnime">GetAnime</a>
 
+<a href="GetCharacter">GetCharacter</a>
+
 <a href="GetManga">GetManga</a>
 
 <a href="GetPerson">GetPerson</a>
