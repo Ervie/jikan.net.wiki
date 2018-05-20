@@ -38,7 +38,8 @@ foreach (var cowboyBebop in bebop.EpisodeCollection)
 
 ## Anime Object Properties
 
- <table><tr><th>Name</th><th>Description</th></tr><tr><td>Aired</td><td>
+ <table><tr><th>Name</th><th>Description</th><th>Additional info</tr>
+<tr><td>Aired</td><td>
 Assiociative keys "from" and "to" which are alternative version of AiredString in ISO8601 format.
 </td></tr><tr><td>AiredString</td><td>
 Airing string parsed from anime's page.
@@ -49,27 +50,27 @@ Anime's background info. Return null if don't have any.
 </td></tr><tr><td>Broadcast</td><td>
 Anime broadcast day and timings (usually JST).
 </td></tr><tr><td>Characters</td><td>
-Manga's extra image URLs.
-</td></tr><tr><td>Completed</td><td>
+Anime's characters collection with basic information.
+</td><td>Requires "CharactersStaff" extension</td></tr><tr><td>Completed</td><td>
 Number of users who labeled anime status as "completed"
-</td></tr><tr><td>Dropped</td><td>
+</td><td>Requires "Stats" extension</td></tr><tr><td>Dropped</td><td>
 Number of users who labeled anime status as "dropped"
-</td></tr><tr><td>Duration</td><td>
+</td><td>Requires "Stats" extension</td></tr><tr><td>Duration</td><td>
 Anime's duration per episode.
 </td></tr><tr><td>EndingTheme</td><td>
 Anime's ending themes numerically indexed with array values.
 </td></tr><tr><td>EpisodeCollection</td><td>
 Anime's ending themes numerically indexed with array values.
-</td></tr><tr><td>Episodes</td><td>
+</td><td>Requires "Episodes" extension</td></tr><tr><td>Episodes</td><td>
 Anime's episode count.
 </td></tr><tr><td>Favorites</td><td>
 Anime favourite count on MyAnimeList.
 </td></tr><tr><td>Genres</td><td>
 Anime's genres numerically indexed with array values.
 </td></tr><tr><td>Images</td><td>
-Manga's extra image URLs.
-</td></tr><tr><td>ImageURL</td><td>
-Anime's image URL
+Anime's extra image URLs.
+</td><td>Requires "Pictures" extension</td></tr><tr><td>ImageURL</td><td>
+Anime's main image URL.
 </td></tr><tr><td>Licensors</td><td>
 Anime's licensors numerically indexed with array values.
 </td></tr><tr><td>LinkCanonical</td><td>
@@ -80,23 +81,23 @@ ID associated with MyAnimeList.
 Anime members count on MyAnimeList.
 </td></tr><tr><td>MoreInfo</td><td>
 Extra information stored in "more info" tab.
-</td></tr><tr><td>News</td><td>
+</td><td>Requires "MoreInfo" extension</td></tr><tr><td>News</td><td>
 News related to anime.
-</td></tr><tr><td>OnHold</td><td>
+</td><td>Requires "News" extension</td></tr><tr><td>OnHold</td><td>
 Number of users who labeled anime status as "on hold"
-</td></tr><tr><td>OpeningTheme</td><td>
+</td><td>Requires "Stats" extension</td></tr><tr><td>OpeningTheme</td><td>
 Anime's opening themes numerically indexed with array values.
 </td></tr><tr><td>PlanToWatch</td><td>
 Number of users who labeled anime status as "plan to watch"
-</td></tr><tr><td>Popularity</td><td>
+</td><td>Requires "Stats" extension</td></tr><tr><td>Popularity</td><td>
 Anime popularity rank on MyAnimeList.
 </td></tr><tr><td>Premiered</td><td>
 Season and year the anime premiered.
 </td></tr><tr><td>Producers</td><td>
 Anime's producers numerically indexed with array values.
 </td></tr><tr><td>PromoVideos</td><td>
-Anime's related videos.
-</td></tr><tr><td>Rank/td><td>
+Anime's related videos URLs.
+</td><td>Requires "Videos" extension</td></tr><tr><td>Rank/td><td>
 Anime rank on MyAnimeList (score).
 </td></tr><tr><td>Rating</td><td>
 Anime's age rating.
@@ -111,8 +112,8 @@ Number of users who added anime to their lists.
 </td></tr><tr><td>Source</td><td>
 Anime source (e .g. "Manga" or "Original").
 </td></tr><tr><td>Staff</td><td>
-Colection of people who worked on anime.
-</td></tr><tr><td>Status</td><td>
+Anime's staff collection with basic information.
+</td><td>Requires "CharactersStaff" extension</td></tr><tr><td>Status</td><td>
 Anime's status (e. g. "Airing").
 </td></tr><tr><td>Studios</td><td>
 Anime's studio(s) numerically indexed with array values.
@@ -128,8 +129,8 @@ Title of the anime in Japanese.
 Anime's multiple titles (if any) seperated by a comma. Return null if there is none.
 </td></tr><tr><td>Topics</td><td>
 Forum topics related to anime.
-</td></tr><tr><td>Type</td><td>
+</td><td>Requires "Forum" extension</td></tr><tr><td>Type</td><td>
 Anime type (e. g. "TV", "Movie").
 </td></tr><tr><td>Watching</td><td>
 Number of users who labeled anime status as "watching"
-</td></tr></table> 
+</td><td>Requires "Stats" extension</td></tr></table> 
