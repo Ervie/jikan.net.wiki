@@ -8,6 +8,8 @@
 
 <a href="GetManga">GetManga</a>
 
+<a href="GetPerson">GetPerson</a>
+
 ## Schema
 
 <a href="Jikan-Class">Jikan</a>
