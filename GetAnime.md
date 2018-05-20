@@ -38,78 +38,98 @@ foreach (var cowboyBebop in bebop.EpisodeCollection)
 
 ## Anime Object Properties
 
- <table><tr><th>Name</th><th>Description</th></tr><tr><td>Authors</td><td>
-Manga's authors numerically indexed with array values.
+ <table><tr><th>Name</th><th>Description</th></tr><tr><td>Aired</td><td>
+Assiociative keys "from" and "to" which are alternative version of AiredString in ISO8601 format.
+</td></tr><tr><td>AiredString</td><td>
+Airing string parsed from anime's page.
+</td></tr><tr><td>Airing</td><td>
+Is anime currently airing.
 </td></tr><tr><td>Background</td><td>
-Manga's background info. Return null if don't have any.
-</td></tr><tr><td>Chapters</td><td>
-Manga's chapter count.
+Anime's background info. Return null if don't have any.
+</td></tr><tr><td>Broadcast</td><td>
+Anime broadcast day and timings (usually JST).
 </td></tr><tr><td>Characters</td><td>
 Manga's extra image URLs.
 </td></tr><tr><td>Completed</td><td>
-Number of users who labeled manga status as "completed"
+Number of users who labeled anime status as "completed"
 </td></tr><tr><td>Dropped</td><td>
-Number of users who labeled manga status as "dropped"
+Number of users who labeled anime status as "dropped"
+</td></tr><tr><td>Duration</td><td>
+Anime's duration per episode.
+</td></tr><tr><td>EndingTheme</td><td>
+Anime's ending themes numerically indexed with array values.
+</td></tr><tr><td>EpisodeCollection</td><td>
+Anime's ending themes numerically indexed with array values.
+</td></tr><tr><td>Episodes</td><td>
+Anime's episode count.
 </td></tr><tr><td>Favorites</td><td>
-Manga favourite count on MyAnimeList.
+Anime favourite count on MyAnimeList.
 </td></tr><tr><td>Genres</td><td>
-Manga's genres numerically indexed with array values.
+Anime's genres numerically indexed with array values.
 </td></tr><tr><td>Images</td><td>
 Manga's extra image URLs.
 </td></tr><tr><td>ImageURL</td><td>
-Manga's image URL
+Anime's image URL
+</td></tr><tr><td>Licensors</td><td>
+Anime's licensors numerically indexed with array values.
 </td></tr><tr><td>LinkCanonical</td><td>
-Manga's canonical link.
+Anime's canonical link.
 </td></tr><tr><td>MalId</td><td>
 ID associated with MyAnimeList.
-</td></tr><tr><td>>Members</td><td>
-Manga members count on MyAnimeList.
+</td></tr><tr><td>Members</td><td>
+Anime members count on MyAnimeList.
 </td></tr><tr><td>MoreInfo</td><td>
 Extra information stored in "more info" tab.
 </td></tr><tr><td>News</td><td>
-News related to manga.
+News related to anime.
 </td></tr><tr><td>OnHold</td><td>
-Number of users who labeled manga status as "on hold"
-</td></tr><tr><td>PlanToRead</td><td>
-Number of users who labeled manga status as "plan to read"
+Number of users who labeled anime status as "on hold"
+</td></tr><tr><td>OpeningTheme</td><td>
+Anime's opening themes numerically indexed with array values.
+</td></tr><tr><td>PlanToWatch</td><td>
+Number of users who labeled anime status as "plan to watch"
 </td></tr><tr><td>Popularity</td><td>
-Manga popularity rank on MyAnimeList.
-</td></tr><tr><td>Published</td><td>
-Assiociative keys "from" and "to" which are alternative version of PublishedString in ISO8601 format.
-</td></tr><tr><td>PublishedString</td><td>
-Airing string parsed from manga's page.
-</td></tr><tr><td>Publishing</td><td>
-Is manga currently being published..
-</td></tr><tr><td>Rank</td><td>
-Manga rank on MyAnimeList (score).
-</td></tr><tr><td>Reading</td><td>
-Number of users who labeled manga status as "reading"
+Anime popularity rank on MyAnimeList.
+</td></tr><tr><td>Premiered</td><td>
+Season and year the anime premiered.
+</td></tr><tr><td>Producers</td><td>
+Anime's producers numerically indexed with array values.
+</td></tr><tr><td>PromoVideos</td><td>
+Anime's related videos.
+</td></tr><tr><td>Rank/td><td>
+Anime rank on MyAnimeList (score).
+</td></tr><tr><td>Rating</td><td>
+Anime's age rating.
 </td></tr><tr><td>Related</td><td>
-Manga's related items (anime, manga, spin offs, etc.)
-</td></tr><tr><td>Score</td><td>
-Manga's score on MyAnimeList up to 2 decimal places.
+Anime's related items (anime, manga, spin offs, etc.)
+</td></tr><tr><td>>Score</td><td>
+Anime's score on MyAnimeList up to 2 decimal places.
 </td></tr><tr><td>ScoredBy</td><td>
-Number of people the manga has been scored by.
+Number of people the anime has been scored by.
 </td></tr><tr><td>ScoreStats</td><td>
-Number of users who added manga to their lists.
-</td></tr><tr><td>Serializations</td><td>
-Manga's serialzations numerically indexed with array values.
+Number of users who added anime to their lists.
+</td></tr><tr><td>Source</td><td>
+Anime source (e .g. "Manga" or "Original").
+</td></tr><tr><td>Staff</td><td>
+Colection of people who worked on anime.
 </td></tr><tr><td>Status</td><td>
-Manga's status (e. g. "Finished").
+Anime's status (e. g. "Airing").
+</td></tr><tr><td>Studios</td><td>
+Anime's studio(s) numerically indexed with array values.
 </td></tr><tr><td>Synopsis</td><td>
-Manga's synopsis.
+Anime's synopsis.
 </td></tr><tr><td>Title</td><td>
-Title of the manga.
+Title of the anime.
 </td></tr><tr><td>TitleEnglish</td><td>
-Title of the manga in English.
+Title of the anime in English.
 </td></tr><tr><td>TitleJapanese</td><td>
-Title of the manga in English.
+Title of the anime in Japanese.
 </td></tr><tr><td>TitleSynonyms</td><td>
-Manga's multiple titles (if any) seperated by a comma. Return null if there is none.
+Anime's multiple titles (if any) seperated by a comma. Return null if there is none.
 </td></tr><tr><td>Topics</td><td>
-Forum topics related to manga.
+Forum topics related to anime.
 </td></tr><tr><td>Type</td><td>
-Manga type (e. g. "Manga", "Light Novel").
-</td></tr><tr><td>Volumes</td><td>
-Manga's volume count.
+Anime type (e. g. "TV", "Movie").
+</td></tr><tr><td>Watching</td><td>
+Number of users who labeled anime status as "watching"
 </td></tr></table> 
