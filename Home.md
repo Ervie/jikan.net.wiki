@@ -8,6 +8,8 @@ Welcome to the jikan.net wiki!
 
 <a href="GetManga">GetManga</a>
 
+<a href="GetPerson">GetPerson</a>
+
 ## Quick Start
 
 ## C#
