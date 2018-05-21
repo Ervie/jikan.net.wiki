@@ -1,6 +1,6 @@
 Welcome to the jikan.net wiki!
 
-<a href="../Getting-Started">Getting started</a>
+<a href="Getting-Started">Getting started</a>
 
 ## Available methods
 
