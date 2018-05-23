@@ -90,5 +90,4 @@ Return list of results related to search.
 Return list of results related to search.
 </td></tr><tr><td><a href="">SearchPerson(String, Int32)</a></td><td>
 Return list of results related to search.
-</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td></tr></table> 
-<a href="#PageHeader">Back to Top</a>
+</td></tr>
