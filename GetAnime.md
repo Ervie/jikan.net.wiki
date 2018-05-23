@@ -103,7 +103,7 @@ Anime rank on MyAnimeList (score).
 Anime's age rating.
 </td></tr><tr><td>Related</td><td>
 Anime's related items (anime, manga, spin offs, etc.)
-</td></tr><tr><td>>Score</td><td>
+</td></tr><tr><td>Score</td><td>
 Anime's score on MyAnimeList up to 2 decimal places.
 </td></tr><tr><td>ScoredBy</td><td>
 Number of people the anime has been scored by.
