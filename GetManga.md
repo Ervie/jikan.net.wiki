@@ -95,7 +95,7 @@ Number of people the manga has been scored by.
 </td></tr><tr><td>ScoreStats</td><td>
 Number of users who added manga to their lists.
 </td><td>Requires "Stats" extension</td></tr><tr><td>Serializations</td><td>
-Manga's serialzations numerically indexed with array values.
+Manga's serializations numerically indexed with array values.
 </td></tr><tr><td>Status</td><td>
 Manga's status (e. g. "Finished").
 </td></tr><tr><td>Synopsis</td><td>
@@ -105,7 +105,7 @@ Title of the manga.
 </td></tr><tr><td>TitleEnglish</td><td>
 Title of the manga in English.
 </td></tr><tr><td>TitleJapanese</td><td>
-Title of the manga in English.
+Title of the manga in Japanese.
 </td></tr><tr><td>TitleSynonyms</td><td>
 Manga's multiple titles (if any) seperated by a comma. Return null if there is none.
 </td></tr><tr><td>Topics</td><td>
