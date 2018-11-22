@@ -20,9 +20,9 @@
 
 <a href="Anime">Anime</a>
 
-### Secondary Classes
-
 <a href="AnimeCharactersStaff">AnimeCharactersStaff</a>
+
+### Secondary Classes
 
 <a href="AnimeEpisode">AnimeEpisode</a>
 
