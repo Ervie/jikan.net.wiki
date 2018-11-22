@@ -12,6 +12,10 @@
 
 <a href="GetPerson">GetPerson</a>
 
-## Schema
+## Class Schema
 
 <a href="Jikan-Class">Jikan</a>
+
+<a href="Anime-Class">Anime</a>
+
+## Enumerations Schema
