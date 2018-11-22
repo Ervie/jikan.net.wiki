@@ -14,8 +14,16 @@
 
 ## Class Schema
 
+### Main Classes
+
 <a href="Jikan-Class">Jikan</a>
 
-<a href="Anime-Class">Anime</a>
+<a href="Anime">Anime</a>
+
+### Secondary Classes
+
+<a href="AnimeCharactersStaff">AnimeCharactersStaff</a>
+
+<a href="AnimeEpisode">AnimeEpisode</a>
 
 ## Enumerations Schema
