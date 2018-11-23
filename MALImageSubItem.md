@@ -15,3 +15,9 @@ Properties
 | `String` | Name | Item's name. | 
 | `String` | Role | Role of character in sub item (anime or manga). Not available in all requests. | 
 | `String` | Url | Url to sub item main page. | 
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | ToString() | Overriden ToString method. | 
