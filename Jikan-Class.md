@@ -24,8 +24,6 @@ public Jikan(
 <dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System<span class="languageSpecificText"><span class="cs">.</span><span class="vb">.</span><span class="cpp">::</span><span class="nu">.</span><span class="fs">.</span></span>Boolean</a><br />Should exception be thrown in case of failed request. If true, failed request return null.</dd>
 </dl> 
 
-The <a href="96a3cb75-b1a5-590f-eae3-de9d5a40f67b">Jikan</a> type exposes the following members.
-
 ## Properties
 
 | Type | Name | Summary | 
