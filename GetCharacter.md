@@ -2,6 +2,14 @@
 
 Return character with given MAL id. This method parses item data by ID from ``https://myanimelist.net/character/{id}``
 
+### Parameters
+
+#### GetCharacter(`Int64` id)
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Int64` | id | MAL id of character. | 
+
 ### Usage
 
 ```csharp
