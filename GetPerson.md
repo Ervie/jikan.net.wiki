@@ -2,6 +2,14 @@
 
 Return person with given MAL id. This method parses item data by ID from ``https://myanimelist.net/person/{id}``
 
+### Parameters
+
+#### GetPerson(`Int64` id)
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Int64` | id | MAL id of person. | 
+
 ### Usage
 
 ```csharp
@@ -16,24 +24,6 @@ foreach (var staffPosition in hayaoMiyazaki.AnimeStaffPositions)
     Console.WriteLine("Anime: " + staffPosition.Anime.Name + ", role: " + staffPosition.Role);
 }
 ```
-
-### Extensions
-
-For specific information from MyAnimeList, user can enter PersonExtension enumeration as second parameter. Possible options are following:
-
- <table><tr><th> </th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:JikanDotNet.PersonExtension.None">**None**</td><td>0</td><td>Basic extension, no extra data.</td></tr><tr><td /><td target="F:JikanDotNet.PersonExtension.Pictures">**Pictures**</td><td>1</td><td>Pictures extension, return extra images of person.</td></tr></table> 
-
-
-```csharp
-// Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
-
-Person norioWakamoto = Task.Run(() => jikan.GetPerson(84, PersonExtension.Pictures)).Result;
-
-// Output -> "4"
-Console.WriteLine(norioWakamoto.Images.Count);
-```
-
 ## Person Object Properties
 
 <table><tr><th>Name</th><th>Description</th><th>Additional information</th>
@@ -68,3 +58,7 @@ Person's voice acting roles.
 </td></tr><tr><td>WebsiteUrl</td><td>
 Person's website URL.
 </td></tr></table> 
+
+## Person Object Properties
+
+`GetPerson` request return an <a href="https://github.com/Ervie/jikan.net/wiki/Person">Person</a> object. Check schema page for <a href="https://github.com/Ervie/jikan.net/wiki/Person">more details</a>.
