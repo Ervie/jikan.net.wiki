@@ -1,5 +1,7 @@
 ## General information
 
+<a href="">Home Page</a>
+
 <a href="Getting-Started">Getting started</a>
 
 ## Methods
