@@ -36,6 +36,19 @@ foreach (AnimeEpisode episode in episodes.EpisodeCollection)
 }
 ```
 
+Some anime has too much episodes to send smoothly over one request. Episodes are splitted into a pages with page size of 100.
+
+```
+// Send request for episodes of "One Piece" anime -> loads data of episodes from 1 to 100
+AnimeEpisodes onePieceEpisodes = jikan.GetAnimeEpisodes(21).Result;
+
+// Send request for episodes of "One Piece" anime -> loads data of episodes from 1 to 100
+onePieceEpisodes = jikan.GetAnimeEpisodes(21,1).Result;
+
+// Send request for episodes of "One Piece" anime -> loads data of episodes from 101 to 200
+onePieceEpisodes = jikan.GetAnimeEpisodes(21, 2).Result;
+```
+
 ## AnimeEpisodes Object Properties
 
 `GetAnimeEpisodes` request return an <a href="https://github.com/Ervie/jikan.net/wiki/AnimeEpisodes">AnimeEpisodes</a> object. 
@@ -45,7 +58,7 @@ foreach (AnimeEpisode episode in episodes.EpisodeCollection)
 | `ICollection<AnimeEpisode>` | EpisodeCollection | Anime's episode collection with basic information. | 
 | `Int32` | EpisodesLastPage | Last page of episodes' list. | 
 
-Most important information is hidden in `EpisodeCollection `, which is collection of <a href="https://github.com/Ervie/jikan.net/wiki/AnimeEpisode">AnimeEpisode</a> object.
+Most important information is hidden in `EpisodeCollection`, which is collection of <a href="https://github.com/Ervie/jikan.net/wiki/AnimeEpisode">AnimeEpisode</a> object.
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
