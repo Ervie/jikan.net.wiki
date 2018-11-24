@@ -23,7 +23,7 @@ Then restore dependencies:
 
 ## Initialization
 
-To be able to call requests, `Jikan' object has to be initialized first. For more reference, see <a href="Jikan">Jikan Class</a>.
+To be able to call requests, `Jikan' object has to be initialized first. For more reference, see <a href="wiki/Jikan">Jikan Class</a>.
 
 ### C#
 
