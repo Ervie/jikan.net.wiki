@@ -4,7 +4,7 @@
 # Jikan Class<span id="PageHeader"> </span>
  
 
-**Namespace:** <a href="ad62b442-2265-c407-7fac-bbc2e4667d86">JikanDotNet</a><br />**Assembly:** JikanDotNet (in JikanDotNet.dll) Version: 1.1.0
+**Namespace:** JikanDotNet<br />**Assembly:** JikanDotNet (in JikanDotNet.dll) Version: 1.1.0
 
 ## Constructor Syntax
 
