@@ -6,6 +6,8 @@
 
 <a href="GetAnime">GetAnime</a>
 
+<a href="GetAnimeEpisodes">GetAnimeEpisodes</a>
+
 <a href="GetCharacter">GetCharacter</a>
 
 <a href="GetManga">GetManga</a>
