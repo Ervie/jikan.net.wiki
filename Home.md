@@ -4,6 +4,8 @@ Welcome to the jikan.net wiki!
 
 ## Available methods
 
+Note: this section will be gradually filled with documented methods, for definition of all (documented and undocumented) available methods check <a href="Jikan">Jikan</a> class schema.
+
 <a href="GetAnime">GetAnime</a>
 
 <a href="GetAnimeEpisodes">GetAnimeEpisodes</a>
