@@ -16,6 +16,8 @@
 
 <a href="GetAnimePictures">GetAnimePictures</a>
 
+<a href="GetAnimeStatistics">GetAnimeStatistics</a>
+
 <a href="GetAnimeVideos">GetAnimeVideos</a>
 
 <a href="GetCharacter">GetCharacter</a>
