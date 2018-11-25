@@ -14,6 +14,8 @@ Note: this section will be gradually filled with documented methods, for definit
 
 <a href="GetAnimePictures">GetAnimePictures</a>
 
+<a href="GetAnimeNews">GetAnimeNews</a>
+
 <a href="GetCharacter">GetCharacter</a>
 
 <a href="GetManga">GetManga</a>
