@@ -40,4 +40,4 @@ foreach (var promo in videos.PromoVideos)
 | `ICollection<EpisodeVideo>` | EpisodeVideos | Anime's related episode videos URLs. | 
 | `ICollection<PromoVideo>` | PromoVideos | Anime's related promo videos URLs. | 
 
-To check sub classes schema, go to <a href=PromoVideo>PromoVideo</a> and <a href=EpisodeVideos >EpisodeVideos </a> pages.
+To check sub classes schema, go to <a href=PromoVideo>PromoVideo</a> and <a href=EpisodeVideo>EpisodeVideo</a> pages.
