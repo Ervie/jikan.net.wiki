@@ -12,6 +12,8 @@
 
 <a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
 
+<a href="GetAnimePictures">GetAnimePictures</a>
+
 <a href="GetCharacter">GetCharacter</a>
 
 <a href="GetManga">GetManga</a>
@@ -136,6 +138,8 @@
 
 <a href="PersonTopEntry">PersonTopEntry</a>
 
+<a href="Picture">Picture</a>
+
 <a href="PromoVideo">PromoVideo</a>
 
 <a href="PublishedManga">PublishedManga</a>
@@ -183,8 +187,6 @@
 <a href="MangaSearchResult">MangaSearchResult</a>
 
 <a href="PersonSearchResult">PersonSearchResult</a>
-
-<a href="Picture">Picture</a>
 
 ## Enumerations Schema
 
