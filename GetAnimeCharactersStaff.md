@@ -39,7 +39,7 @@ foreach (var staffMember in charactersStaff.Staff)
 | `ICollection<CharacterEntry>` | Characters | Anime's characters collection with basic information. | 
 | `ICollection<StaffPositionEntry>` | Staff | Anime's staff collection with basic information. | 
 
-'Characters' collection contains data with following schema:
+`Characters` collection contains data with following schema:
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -50,7 +50,7 @@ foreach (var staffMember in charactersStaff.Staff)
 | `String` | Url | Url to character's main page. | 
 | `ICollection<VoiceActorEntry>` | VoiceActors | Character's list of voice actor in this entry (anime only). | 
 
-'Staff' collection contains data with following schema:
+`Staff` collection contains data with following schema:
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
