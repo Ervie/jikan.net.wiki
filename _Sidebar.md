@@ -12,9 +12,9 @@
 
 <a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
 
-<a href="GetAnimePictures">GetAnimePictures</a>
-
 <a href="GetAnimeNews">GetAnimeNews</a>
+
+<a href="GetAnimePictures">GetAnimePictures</a>
 
 <a href="GetCharacter">GetCharacter</a>
 
