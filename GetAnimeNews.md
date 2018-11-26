@@ -1,6 +1,6 @@
 ## GetAnimeNews
 
-Returns collections of news related to anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/pics``
+Returns collections of news related to anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/news``
 
 ### Parameters
 
