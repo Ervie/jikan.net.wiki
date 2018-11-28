@@ -28,6 +28,8 @@
 
 <a href="GetManga">GetManga</a>
 
+<a href="GetMangaCharacters">GetMangaCharacters</a>
+
 <a href="GetMangaPictures">GetMangaPictures</a>
 
 <a href="GetPerson">GetPerson</a>
