@@ -14,6 +14,8 @@ Note: this section will be gradually filled with documented methods, for definit
 
 <a href="GetAnimeForumTopics">GetAnimeForumTopics</a>
 
+<a href="GetAnimeMoreInfo">GetAnimeMoreInfo</a>
+
 <a href="GetAnimeNews">GetAnimeNews</a>
 
 <a href="GetAnimePictures">GetAnimePictures</a>
