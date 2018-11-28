@@ -38,7 +38,7 @@ foreach (AnimeEpisode episode in episodes.EpisodeCollection)
 
 Some anime has too much episodes to send smoothly over one request. Episodes are splitted into a pages with page size of 100.
 
-```
+```csharp
 // Send request for episodes of "One Piece" anime -> loads data of episodes from 1 to 100
 AnimeEpisodes onePieceEpisodes = jikan.GetAnimeEpisodes(21).Result;
 
