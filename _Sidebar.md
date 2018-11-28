@@ -12,6 +12,8 @@
 
 <a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
 
+<a href="GetAnimeForumTopics">GetAnimeForumTopics</a>
+
 <a href="GetAnimeNews">GetAnimeNews</a>
 
 <a href="GetAnimePictures">GetAnimePictures</a>
