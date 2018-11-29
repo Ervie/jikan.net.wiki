@@ -6,33 +6,20 @@
 
 ## Methods
 
-<a href="GetAnime">GetAnime</a>
-
-<a href="GetAnimeEpisodes">GetAnimeEpisodes</a>
-
-<a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
-
-<a href="GetAnimeForumTopics">GetAnimeForumTopics</a>
-
-<a href="GetAnimeMoreInfo">GetAnimeMoreInfo</a>
-
-<a href="GetAnimeNews">GetAnimeNews</a>
-
-<a href="GetAnimePictures">GetAnimePictures</a>
-
-<a href="GetAnimeStatistics">GetAnimeStatistics</a>
-
-<a href="GetAnimeVideos">GetAnimeVideos</a>
-
-<a href="GetCharacter">GetCharacter</a>
-
-<a href="GetManga">GetManga</a>
-
-<a href="GetMangaCharacters">GetMangaCharacters</a>
-
-<a href="GetMangaPictures">GetMangaPictures</a>
-
-<a href="GetPerson">GetPerson</a>
+- <a href="GetAnime">GetAnime</a>
+- <a href="GetAnimeEpisodes">GetAnimeEpisodes</a>
+- <a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
+- <a href="GetAnimeForumTopics">GetAnimeForumTopics</a>
+- <a href="GetAnimeMoreInfo">GetAnimeMoreInfo</a>
+- <a href="GetAnimeNews">GetAnimeNews</a>
+- <a href="GetAnimePictures">GetAnimePictures</a>
+- <a href="GetAnimeStatistics">GetAnimeStatistics</a>
+- <a href="GetAnimeVideos">GetAnimeVideos</a>
+- <a href="GetCharacter">GetCharacter</a>
+- <a href="GetManga">GetManga</a>
+- <a href="GetMangaCharacters">GetMangaCharacters</a>
+- <a href="GetMangaPictures">GetMangaPictures</a>
+- <a href="GetPerson">GetPerson</a>
 
 ## Class Schema
 
