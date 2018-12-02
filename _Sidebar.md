@@ -16,6 +16,7 @@
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
 - <a href="GetCharacter">GetCharacter</a>
+- <a href="GetCharacterPictures">GetCharacterPictures</a>
 - <a href="GetManga">GetManga</a>
 - <a href="GetMangaCharacters">GetMangaCharacters</a>
 - <a href="GetMangaForumTopics">GetMangaForumTopics</a>
