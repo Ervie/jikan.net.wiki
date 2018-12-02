@@ -18,6 +18,7 @@
 - <a href="GetCharacter">GetCharacter</a>
 - <a href="GetManga">GetManga</a>
 - <a href="GetMangaCharacters">GetMangaCharacters</a>
+- <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetPerson">GetPerson</a>
 
