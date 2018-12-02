@@ -1,6 +1,6 @@
 ## `AnimeSubEntry`
 
-Entry on manga model class (used in genres, schedules, seasons and producers).
+Entry on anime model class (used in genres, schedules, seasons and producers).
 ```csharp
 public class JikanDotNet.AnimeSubEntry
 
