@@ -8,7 +8,7 @@ Returns collections of news related to mangawith given MAL id. This method parse
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Int64` | id | MAL id of anime. | 
+| `Int64` | id | MAL id of manga. | 
 
 
 ### Usage
