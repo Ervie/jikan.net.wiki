@@ -26,6 +26,7 @@
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
 - <a href="GetPerson">GetPerson</a>
 - <a href="GetPersonPictures">GetPersonPictures</a>
+- <a href="GetSeason">GetSeason</a>
 
 ## Class Schema
 
