@@ -1,6 +1,6 @@
 ## GetAnimeForumTopics
 
-Return collection of episodes from anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/episodes``
+Returns collections of forum topics related to anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/forum``
 
 ### Parameters
 
