@@ -19,6 +19,7 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetManga">GetManga</a>
 - <a href="GetMangaCharacters">GetMangaCharacters</a>
 - <a href="GetMangaForumTopics">GetMangaForumTopics</a>
+- <a href="GetMangaMoreInfo">GetMangaMoreInfo</a>
 - <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
