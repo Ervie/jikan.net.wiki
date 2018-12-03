@@ -41,6 +41,7 @@
 ### Rankings
 
 - <a href="GetAnimeTop">GetAnimeTop</a>
+- <a href="GetMangaTop">GetMangaTop</a>
 
 ### Other
 
