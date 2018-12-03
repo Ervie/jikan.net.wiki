@@ -6,6 +6,8 @@
 
 ## Methods
 
+### Anime
+
 - <a href="GetAnime">GetAnime</a>
 - <a href="GetAnimeEpisodes">GetAnimeEpisodes</a>
 - <a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
@@ -15,8 +17,14 @@
 - <a href="GetAnimePictures">GetAnimePictures</a>
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
+
+### Characters
+
 - <a href="GetCharacter">GetCharacter</a>
 - <a href="GetCharacterPictures">GetCharacterPictures</a>
+
+### Manga
+
 - <a href="GetManga">GetManga</a>
 - <a href="GetMangaCharacters">GetMangaCharacters</a>
 - <a href="GetMangaForumTopics">GetMangaForumTopics</a>
@@ -24,8 +32,14 @@
 - <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
+
+### People
+
 - <a href="GetPerson">GetPerson</a>
 - <a href="GetPersonPictures">GetPersonPictures</a>
+
+### Other
+
 - <a href="GetSeason">GetSeason</a>
 
 ## Class Schema
