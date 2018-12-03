@@ -26,6 +26,7 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
 - <a href="GetMangaTop">GetMangaTop</a>
+- <a href="GetPeopleTop">GetPeopleTop</a>
 - <a href="GetPerson">GetPerson</a>
 - <a href="GetPersonPictures">GetPersonPictures</a>
 - <a href="GetSchedule">GetSchedule</a>
