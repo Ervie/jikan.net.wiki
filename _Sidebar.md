@@ -41,6 +41,7 @@
 ### Other
 
 - <a href="GetSeason">GetSeason</a>
+- <a href="GetSeasonArchive">GetSeasonArchive</a>
 
 ## Class Schema
 
