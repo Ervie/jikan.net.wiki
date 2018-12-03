@@ -10,4 +10,4 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `ICollection<MangaTopEntry>` | Top | Collection of anime entries on top list. | 
+| `ICollection<MangaTopEntry>` | Top | Collection of manga entries on top list. | 
