@@ -27,6 +27,7 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetPerson">GetPerson</a>
 - <a href="GetPersonPictures">GetPersonPictures</a>
 - <a href="GetSeason">GetSeason</a>
+- <a href="GetSeasonArchive">GetSeasonArchive</a>
 
 ## Quick Start
 
