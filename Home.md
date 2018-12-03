@@ -14,6 +14,7 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetAnimeNews">GetAnimeNews</a>
 - <a href="GetAnimePictures">GetAnimePictures</a>
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
+- <a href="GetAnimeTop">GetAnimeTop</a>
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
 - <a href="GetCharacter">GetCharacter</a>
 - <a href="GetCharacterPictures">GetCharacterPictures</a>
@@ -24,12 +25,12 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
+- <a href="GetMangaTop">GetMangaTop</a>
 - <a href="GetPerson">GetPerson</a>
 - <a href="GetPersonPictures">GetPersonPictures</a>
 - <a href="GetSchedule">GetSchedule</a>
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
-- <a href="GetAnimeTop">GetAnimeTop</a>
 
 ## Quick Start
 
