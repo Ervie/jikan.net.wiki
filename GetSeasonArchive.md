@@ -7,7 +7,7 @@ Returns list of availaible season to query with <a href="https://github.com/Ervi
 
 #### GetSeasonArchive()
 
-This method does not have parameters.
+This method does not accept any parameters.
 
 ### Usage
 
