@@ -38,6 +38,10 @@
 - <a href="GetPerson">GetPerson</a>
 - <a href="GetPersonPictures">GetPersonPictures</a>
 
+### Rankings
+
+- <a href="GetAnimeTop">GetAnimeTop</a>
+
 ### Other
 
 - <a href="GetSchedule">GetSchedule</a>
