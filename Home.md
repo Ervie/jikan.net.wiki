@@ -29,6 +29,7 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetSchedule">GetSchedule</a>
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
+- <a href="GetAnimeTop">GetAnimeTop</a>
 
 ## Quick Start
 
