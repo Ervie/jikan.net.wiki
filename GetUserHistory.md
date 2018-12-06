@@ -1,6 +1,6 @@
 ## GetUserHistory
 
-Returns information about user's history with given username. This method parses item data by username from ``https://myanimelist.net/history /{username}``
+Returns information about user's history with given username. This method parses item data by username from ``https://myanimelist.net/history/{username}``
 
 ### Parameters
 
