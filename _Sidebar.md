@@ -48,6 +48,7 @@
 ### Other
 
 - <a href="GetAnimeGenre">GetAnimeGenre</a>
+- <a href="GetMagazine">GetMagazine</a>
 - <a href="GetMangaGenre">GetMangaGenre</a>
 - <a href="GetProducer">GetProducer</a>
 - <a href="GetSchedule">GetSchedule</a>
