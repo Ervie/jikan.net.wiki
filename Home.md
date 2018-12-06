@@ -45,6 +45,10 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetMangaTop">GetMangaTop</a>
 - <a href="GetPeopleTop">GetPeopleTop</a>
 
+### Users
+
+- <a href="GetUserProfile">GetUserProfile</a>
+
 ### Other
 
 - <a href="GetAnimeGenre">GetAnimeGenre</a>
