@@ -48,6 +48,7 @@ Note: this section will be gradually filled with documented methods, for definit
 ### Other
 
 - <a href="GetAnimeGenre">GetAnimeGenre</a>
+- <a href="GetMangaGenre">GetMangaGenre</a>
 - <a href="GetSchedule">GetSchedule</a>
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
