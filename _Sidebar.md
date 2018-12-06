@@ -47,6 +47,7 @@
 
 ### Users
 
+- <a href="GetUserFriends">GetUserFriends</a>
 - <a href="GetUserHistory">GetUserHistory</a>
 - <a href="GetUserProfile">GetUserProfile</a>
 
