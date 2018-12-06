@@ -6,6 +6,8 @@ Welcome to the jikan.net wiki!
 
 Note: this section will be gradually filled with documented methods, for definition of all (documented and undocumented) available methods check <a href="Jikan-Class">Jikan</a> class schema.
 
+### Anime
+
 - <a href="GetAnime">GetAnime</a>
 - <a href="GetAnimeEpisodes">GetAnimeEpisodes</a>
 - <a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
@@ -14,11 +16,15 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetAnimeNews">GetAnimeNews</a>
 - <a href="GetAnimePictures">GetAnimePictures</a>
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
-- <a href="GetAnimeTop">GetAnimeTop</a>
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
+
+### Characters
+
 - <a href="GetCharacter">GetCharacter</a>
 - <a href="GetCharacterPictures">GetCharacterPictures</a>
-- <a href="GetCharactersTop">GetCharactersTop</a>
+
+### Manga
+
 - <a href="GetManga">GetManga</a>
 - <a href="GetMangaCharacters">GetMangaCharacters</a>
 - <a href="GetMangaForumTopics">GetMangaForumTopics</a>
@@ -26,10 +32,22 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
-- <a href="GetMangaTop">GetMangaTop</a>
-- <a href="GetPeopleTop">GetPeopleTop</a>
+
+### People
+
 - <a href="GetPerson">GetPerson</a>
 - <a href="GetPersonPictures">GetPersonPictures</a>
+
+### Rankings
+
+- <a href="GetAnimeTop">GetAnimeTop</a>
+- <a href="GetCharactersTop">GetCharactersTop</a>
+- <a href="GetMangaTop">GetMangaTop</a>
+- <a href="GetPeopleTop">GetPeopleTop</a>
+
+### Other
+
+- <a href="GetAnimeGenre">GetAnimeGenre</a>
 - <a href="GetSchedule">GetSchedule</a>
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
