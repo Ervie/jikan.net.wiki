@@ -72,6 +72,6 @@ mangaGenre = await jikan.GetMangaGenre(GenreSearch.Sports, 3);
 | `MALSubItem` | Metadata | Metadata about genre. | 
 | `Int32` | TotalCount | Total count of manga or manga with assigned | 
 
-Each of properties is a collection of `MangaSubEntry`, which type for anime entry used in genres, schedules, seasons and magazines requests. Check schema page for <a href="https://github.com/Ervie/jikan.net/wiki/MangaSubEntry">more details</a>.
+Each of properties is a collection of `MangaSubEntry`, which type for anime entry used in genres and magazines requests. Check schema page for <a href="https://github.com/Ervie/jikan.net/wiki/MangaSubEntry">more details</a>.
 
 `Metadata` contains basic information about genre, such as name and mal id. Check schema of <a href="https://github.com/Ervie/jikan.net/wiki/MALSubItem">MALSubItem here</a>.
