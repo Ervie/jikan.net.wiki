@@ -4,7 +4,7 @@ Returns information about user's profile with given username. This method parses
 
 ### Parameters
 
-#### GetMagazine(`String` username)
+#### GetUserProfile(`String` username)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
