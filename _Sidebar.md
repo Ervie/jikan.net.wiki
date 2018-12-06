@@ -49,6 +49,7 @@
 
 - <a href="GetAnimeGenre">GetAnimeGenre</a>
 - <a href="GetMangaGenre">GetMangaGenre</a>
+- <a href="GetProducer">GetProducer</a>
 - <a href="GetSchedule">GetSchedule</a>
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
