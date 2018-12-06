@@ -47,6 +47,7 @@
 
 ### Users
 
+- <a href="GetUserHistory">GetUserHistory</a>
 - <a href="GetUserProfile">GetUserProfile</a>
 
 ### Other
