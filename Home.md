@@ -47,6 +47,7 @@ Note: this section will be gradually filled with documented methods, for definit
 
 ### Users
 
+- <a href="GetUserFriends">GetUserFriends</a>
 - <a href="GetUserHistory">GetUserHistory</a>
 - <a href="GetUserProfile">GetUserProfile</a>
 
