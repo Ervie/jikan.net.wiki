@@ -1,6 +1,6 @@
 ## GetProducer
 
-Returns information about producer with given MAL id. This method parses item data by ID from ``https://myanimelist.net/manga/genre/{ID}/``
+Returns information about producer with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/producer/{ID}/``
 
 ### Parameters
 
