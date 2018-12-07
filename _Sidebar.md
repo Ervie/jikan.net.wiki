@@ -97,7 +97,6 @@
 - <a href="MoreInfo">MoreInfo</a>
 - <a href="PeopleTop">PeopleTop</a>
 - <a href="Person">Person</a>
-- <a href="PersonSearchEntry">PersonSearchEntry</a>
 - <a href="Producer">Producer</a>
 - <a href="Schedule">Schedule</a>
 - <a href="Season">Season</a>
@@ -157,6 +156,7 @@
 - <a href="MangaSearchConfig">MangaSearchConfig</a>
 - <a href="MangaSearchEntry">MangaSearchEntry</a>
 - <a href="MangaSearchResult">MangaSearchResult</a>
+- <a href="PersonSearchEntry">PersonSearchEntry</a>
 - <a href="PersonSearchResult">PersonSearchResult</a>
 
 ## Enumerations Schema
