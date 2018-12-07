@@ -47,8 +47,10 @@
 
 ### Users
 
+- <a href="GetUserAnimeList">GetUserAnimeList</a>
 - <a href="GetUserFriends">GetUserFriends</a>
 - <a href="GetUserHistory">GetUserHistory</a>
+- <a href="GetUserMangaList">GetUserMangaList</a>
 - <a href="GetUserProfile">GetUserProfile</a>
 
 ### Other
