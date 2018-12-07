@@ -48,6 +48,7 @@
 ### Search
 
 - <a href="SearchAnime">SearchAnime</a>
+- <a href="SearchManga">SearchManga</a>
 
 ### Users
 
