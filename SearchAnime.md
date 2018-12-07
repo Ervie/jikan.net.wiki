@@ -101,7 +101,7 @@ animeSearchResult = jikan.SearchAnime("xxx", 2, animeSearchConfig).Result;
 
 ## AnimeSearchResult ResultProperties
 
-`GetUserMangaList` request return an <a href="https://github.com/Ervie/jikan.net/wiki/AnimeSearchResult">AnimeSearchResult</a> object. Schema:
+`SearchManga` request return an <a href="https://github.com/Ervie/jikan.net/wiki/AnimeSearchResult">AnimeSearchResult</a> object. Schema:
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
