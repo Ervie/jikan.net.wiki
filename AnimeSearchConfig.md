@@ -17,7 +17,7 @@ Properties
 | `AgeRating` | Rating | Age rating. | 
 | `Nullable<Int32>` | Score | Minimum score results (1-10). | 
 | `Nullable<DateTime>` | StartDate | Filter start date of results. | 
-| `Status` | Status | Current status. | 
+| `AiringStatus` | Status | Current status. | 
 | `AnimeType` | Type | Anime type of searched result; | 
 
 
