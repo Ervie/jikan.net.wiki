@@ -70,6 +70,10 @@
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
 
+### Jikan Metadata 
+
+- <a href="StatusMetadata">StatusMetadata</a>
+
 ## Class Schema
 
 ### Main Classes
