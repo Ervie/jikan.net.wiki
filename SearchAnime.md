@@ -61,7 +61,7 @@ AnimeSearchResult animeSearchResult = await jikan.SearchAnime("haibane");
 Console.WriteLine(animeSearchResult.Results.First().Title);
 
 // Send request to search anime with "gundam" key word, second page of results
-animeSearchResult = await jikan.SearchAnime("gundam", 2).Result;
+animeSearchResult = await jikan.SearchAnime("gundam", 2);
 
 AnimeSearchConfig animeSearchConfig = new AnimeSearchConfig()
 {
@@ -70,7 +70,7 @@ AnimeSearchConfig animeSearchConfig = new AnimeSearchConfig()
 };
 
 // Send request to search anime with "gundam" key word, movies with score bigger than 7 only.
-animeSearchResult = await jikan.SearchAnime("gundam", animeSearchConfig).Result;
+animeSearchResult = await jikan.SearchAnime("gundam", animeSearchConfig);
 
 animeSearchConfig = new AnimeSearchConfig()
 {
@@ -79,7 +79,7 @@ animeSearchConfig = new AnimeSearchConfig()
 };
 
 // Send request to search anime with "samurai" key word, with action and/or adventure genre.
-animeSearchResult = await jikan.SearchAnime("samurai", animeSearchConfig).Result;
+animeSearchResult = await jikan.SearchAnime("samurai", animeSearchConfig);
 
 animeSearchConfig = new AnimeSearchConfig()
 {
@@ -88,7 +88,7 @@ animeSearchConfig = new AnimeSearchConfig()
 };
 
 // Send request to search anime with "samurai" key word, without mecha and/or romance genre.
-animeSearchResult = await jikan.SearchAnime("samurai", animeSearchConfig).Result;
+animeSearchResult = await jikan.SearchAnime("samurai", animeSearchConfig);
 animeSearchConfig = new AnimeSearchConfig()
 
 {
@@ -96,7 +96,7 @@ animeSearchConfig = new AnimeSearchConfig()
 };
 
 // Send request to search anime with "xxx" key word, adult anime only, second page of results
-animeSearchResult = jikan.SearchAnime("xxx", 2, animeSearchConfig).Result;
+animeSearchResult = await jikan.SearchAnime("xxx", 2, animeSearchConfig);
 ```
 
 ## AnimeSearchResult ResultProperties
