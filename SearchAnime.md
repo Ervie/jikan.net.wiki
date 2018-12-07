@@ -34,7 +34,7 @@ Returns list of results related to search. This method parses item data by usern
 
 ### Filtering
 
-By default `SearchAnime` search in all accessible anime. It is possible to filter returned entries using overload method with `AnimeSearchConfig` object by defining `AnimeSearchConfig` object and passing it to `SearchAnime` method. Schema: 
+By default `SearchAnime` search in all accessible anime. It is possible to filter returned entries using overload method  by defining `AnimeSearchConfig` object and passing it to `SearchAnime` method. Schema: 
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
