@@ -45,6 +45,10 @@
 - <a href="GetMangaTop">GetMangaTop</a>
 - <a href="GetPeopleTop">GetPeopleTop</a>
 
+### Search
+
+- <a href="SearchAnime">SearchAnime</a>
+
 ### Users
 
 - <a href="GetUserAnimeList">GetUserAnimeList</a>
