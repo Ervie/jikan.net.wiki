@@ -53,14 +53,14 @@ By default `SearchManga` search in all accessible manga. It is possible to filte
 // Initialize JikanWrapper
 IJikan jikan = new Jikan(true);
 
-// Send request for search manga with "berserk" key word
+// Send request to search manga with "berserk" key word
 MangaSearchResult mangaSearchResult = await jikan.SearchManga("berserk");
 
 // Print title of the first result
 // Output -> "Berserk"
 Console.WriteLine(mangaSearchResult.Results.First().Title);
 
-// Send request for search manga with "gundam" key word, second page of results
+// Send request to search manga with "gundam" key word, second page of results
 mangaSearchResult = await jikan.SearchManga("gundam", 2);
 
 MangaSearchConfig mangaSearchConfig = new MangaSearchConfig()
@@ -69,7 +69,7 @@ MangaSearchConfig mangaSearchConfig = new MangaSearchConfig()
 	Score = 5
 };
 
-// Send request for search manga with "gundam" key word, novel/light novel with score bigger than 5 only.
+// Send request to search manga with "gundam" key word, novel/light novel with score bigger than 5 only.
 mangaSearchResult = await jikan.SearchManga("gundam", mangaSearchConfig);
 
 mangaSearchConfig = new MangaSearchConfig()
@@ -78,7 +78,7 @@ mangaSearchConfig = new MangaSearchConfig()
 	GenreIncluded = true
 };
 
-// Send request for search manga with "samurai" key word, with Mecha and/or adventure genre.
+// Send request to search manga with "samurai" key word, with Mecha and/or adventure genre.
 mangaSearchResult = await jikan.SearchManga("samurai", mangaSearchConfig);
 
 mangaSearchConfig = new MangaSearchConfig()
@@ -95,7 +95,7 @@ mangaSearchConfig = new MangaSearchConfig()
 	Rating = AgeRating.RX
 };
 
-// Send request for search manga with "xxx" key word, adult anime only, second page of results
+// Send request to search manga with "xxx" key word, adult anime only, second page of results
 mangaSearchResult = await jikan.SearchManga("xxx", 2, mangaSearchConfig);
 ```
 
