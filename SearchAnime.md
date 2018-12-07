@@ -53,14 +53,14 @@ By default `SearchAnime` search in all accessible anime. It is possible to filte
 // Initialize JikanWrapper
 IJikan jikan = new Jikan(true);
 
-// Send request for search anime with "haibane" key word
+// Send request to search anime with "haibane" key word
 AnimeSearchResult animeSearchResult = await jikan.SearchAnime("haibane");
 
 // Print title of the first result
 // Output -> "Haibane Renmei"
 Console.WriteLine(animeSearchResult.Results.First().Title);
 
-// Send request for search anime with "gundam" key word, second page of results
+// Send request to search anime with "gundam" key word, second page of results
 animeSearchResult = await jikan.SearchAnime("gundam", 2).Result;
 
 AnimeSearchConfig animeSearchConfig = new AnimeSearchConfig()
@@ -69,7 +69,7 @@ AnimeSearchConfig animeSearchConfig = new AnimeSearchConfig()
 	Score = 7
 };
 
-// Send request for search anime with "gundam" key word, movies with score bigger than 7 only.
+// Send request to search anime with "gundam" key word, movies with score bigger than 7 only.
 animeSearchResult = await jikan.SearchAnime("gundam", animeSearchConfig).Result;
 
 animeSearchConfig = new AnimeSearchConfig()
@@ -78,7 +78,7 @@ animeSearchConfig = new AnimeSearchConfig()
 	GenreIncluded = true
 };
 
-// Send request for search anime with "samurai" key word, with action and/or adventure genre.
+// Send request to search anime with "samurai" key word, with action and/or adventure genre.
 animeSearchResult = await jikan.SearchAnime("samurai", animeSearchConfig).Result;
 
 animeSearchConfig = new AnimeSearchConfig()
@@ -87,7 +87,7 @@ animeSearchConfig = new AnimeSearchConfig()
 	GenreIncluded = false
 };
 
-// Send request for search anime with "samurai" key word, without mecha and/or romance genre.
+// Send request to search anime with "samurai" key word, without mecha and/or romance genre.
 animeSearchResult = await jikan.SearchAnime("samurai", animeSearchConfig).Result;
 animeSearchConfig = new AnimeSearchConfig()
 
@@ -95,7 +95,7 @@ animeSearchConfig = new AnimeSearchConfig()
 	Rating = AgeRating.RX
 };
 
-// Send request for search anime with "xxx" key word, adult anime only, second page of results
+// Send request to search anime with "xxx" key word, adult anime only, second page of results
 animeSearchResult = jikan.SearchAnime("xxx", 2, animeSearchConfig).Result;
 ```
 
