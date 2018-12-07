@@ -4,8 +4,6 @@ Welcome to the jikan.net wiki!
 
 ## Available methods
 
-Note: this section will be gradually filled with documented methods, for definition of all (documented and undocumented) available methods check <a href="Jikan-Class">Jikan</a> class schema.
-
 ### Anime
 
 - <a href="GetAnime">GetAnime</a>
@@ -69,6 +67,10 @@ Note: this section will be gradually filled with documented methods, for definit
 - <a href="GetSchedule">GetSchedule</a>
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
+
+### Jikan Metadata 
+
+- <a href="StatusMetadata">StatusMetadata</a>
 
 ## Quick Start
 
