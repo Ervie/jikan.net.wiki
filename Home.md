@@ -48,6 +48,7 @@ Note: this section will be gradually filled with documented methods, for definit
 ### Search
 
 - <a href="SearchAnime">SearchAnime</a>
+- <a href="SearchManga">SearchManga</a>
 
 ### Users
 
