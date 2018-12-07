@@ -1,6 +1,6 @@
 ## SearchAnime
 
-Returns list of results related to search. This method parses item data by username from ``https://myanimelist.net/anime.php``. Returned list is paged with page size equal 50 animeentries.
+Returns list of results related to search. This method parses item data by username from ``https://myanimelist.net/anime.php``. Returned list is paged with page size equal 50 anime entries.
 
 ### Parameters
 
