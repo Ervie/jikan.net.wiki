@@ -19,7 +19,7 @@ Returns information about user's history with given username. This method parses
 
 ### Filtering history
 
-By default `GetUserHistory` returns information about updates relatred to both anime and manga. It is possible to filter returned entries using overload method with `UserHistoryExtension` enum. List of possible values:
+By default `GetUserHistory` returns information about updates related to both anime and manga. It is possible to filter returned entries using overload method with `UserHistoryExtension` enum. List of possible values:
 
 | Value | Name | Summary | 
 | --- | --- | --- | 
