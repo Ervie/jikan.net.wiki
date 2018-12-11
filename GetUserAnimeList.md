@@ -78,4 +78,4 @@ animeList = await jikan.GetUserAnimeList("Ervelan", UserAnimeListExtension.Compl
 | --- | --- | --- | 
 | `ICollection<AnimeListEntry>` | Anime | Collection of user's anime on their anime list. | 
 
-`Anime` is a collection of `AnimeListEntry` objects. For schema for letter, check <a href="https://github.com/Ervie/jikan.net/wiki/AnimeListEntry">it's page</a>.
+`Anime` is a collection of `AnimeListEntry` objects. For schema for latter, check <a href="https://github.com/Ervie/jikan.net/wiki/AnimeListEntry">it's page</a>.
