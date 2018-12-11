@@ -34,7 +34,7 @@ Returns entries on user's manga list. This method parses item data by username f
 
 ### Filtering
 
-By default `GetUserMangaList` returns information all manga entries. It is possible to filter returned entries using overload method with `UserMangaListExtension` enum. List of possible values:
+By default `GetUserMangaList` returns information about all manga entries. It is possible to filter returned entries using overload method with `UserMangaListExtension` enum. List of possible values:
 
 
 | Value | Name | Summary | 
