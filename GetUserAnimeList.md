@@ -34,7 +34,7 @@ Returns entries on user's anime list. This method parses item data by username f
 
 ### Filtering
 
-By default `GetUserAnimeList` returns information all anime entries. It is possible to filter returned entries using overload method with `UserAnimeListExtension` enum. List of possible values:
+By default `GetUserAnimeList` returns information about all anime entries. It is possible to filter returned entries using overload method with `UserAnimeListExtension` enum. List of possible values:
 
 | Value | Name | Summary | 
 | --- | --- | --- | 
