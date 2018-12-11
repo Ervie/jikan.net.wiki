@@ -79,4 +79,4 @@ mangalist = await jikan.GetUserMangaList("SonMati", UserMangaListExtension.Compl
 | --- | --- | --- | 
 | `ICollection<MangaListEntry>` | Manga | Collection of user's manga on their manga list. | 
 
-`Manga` is a collection of `MangaListEntry` objects. For schema for letter, check <a href="https://github.com/Ervie/jikan.net/wiki/MangaListEntry">it's page</a>.
+`Manga` is a collection of `MangaListEntry` objects. For schema for latter, check <a href="https://github.com/Ervie/jikan.net/wiki/MangaListEntry">it's page</a>.
