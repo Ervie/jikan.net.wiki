@@ -63,7 +63,6 @@ Most important information is hidden in `EpisodeCollection`, which is collection
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `TimePeriod` | Aired | Date when episode aired at first. | 
-| `String` | EpisodeNumber | Episode number as a string. | 
 | `Nullable<Boolean>` | Filler | Is the episode filler. | 
 | `String` | ForumUrl | URL to the forum topic of the episode. | 
 | `Int64` | Id | ID associated with MyAnimeList. | 
