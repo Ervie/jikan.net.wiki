@@ -2,7 +2,7 @@
 
 Producer model class.
 ```csharp
-public class JikanDotNet.Producer
+public class JikanDotNet.Producer : IMalEntity
 
 ```
 
