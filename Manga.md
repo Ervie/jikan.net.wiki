@@ -2,7 +2,7 @@
 
 Manga model class.
 ```csharp
-public class JikanDotNet.Manga
+public class JikanDotNet.Manga : IMalEntity
 
 ```
 
