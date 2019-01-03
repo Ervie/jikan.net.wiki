@@ -13,13 +13,20 @@ Welcome to the jikan.net wiki!
 - <a href="GetAnimeMoreInfo">GetAnimeMoreInfo</a>
 - <a href="GetAnimeNews">GetAnimeNews</a>
 - <a href="GetAnimePictures">GetAnimePictures</a>
+- GetAnimeRecommendations
+- GetAnimeReviews
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
+- GetAnimeUserUpdates
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
 
 ### Characters
 
 - <a href="GetCharacter">GetCharacter</a>
 - <a href="GetCharacterPictures">GetCharacterPictures</a>
+
+### Club
+- GetClub
+- GetClubMembers
 
 ### Manga
 
@@ -29,7 +36,10 @@ Welcome to the jikan.net wiki!
 - <a href="GetMangaMoreInfo">GetMangaMoreInfo</a>
 - <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
+- GetMangaRecommendations
+- GetMangaReviews
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
+- GetMangaUserUpdates
 
 ### People
 
@@ -42,6 +52,12 @@ Welcome to the jikan.net wiki!
 - <a href="GetCharactersTop">GetCharactersTop</a>
 - <a href="GetMangaTop">GetMangaTop</a>
 - <a href="GetPeopleTop">GetPeopleTop</a>
+
+### Season
+
+- <a href="GetSeason">GetSeason</a>
+- <a href="GetSeasonArchive">GetSeasonArchive</a>
+- GetSeasonLater
 
 ### Search
 
@@ -65,8 +81,6 @@ Welcome to the jikan.net wiki!
 - <a href="GetMangaGenre">GetMangaGenre</a>
 - <a href="GetProducer">GetProducer</a>
 - <a href="GetSchedule">GetSchedule</a>
-- <a href="GetSeason">GetSeason</a>
-- <a href="GetSeasonArchive">GetSeasonArchive</a>
 
 ### Jikan Metadata 
 
