@@ -2,7 +2,7 @@
 
 Person model class.
 ```csharp
-public class JikanDotNet.Person
+public class JikanDotNet.Person : IMalEntity
 
 ```
 
