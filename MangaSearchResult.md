@@ -2,7 +2,7 @@
 
 Model class for result from searching manga.
 ```csharp
-public class JikanDotNet.MangaSearchResult
+public class JikanDotNet.MangaSearchResult : BaseJikanRequest
 
 ```
 
