@@ -2,7 +2,7 @@
 
 User's anime list model class.
 ```csharp
-public class JikanDotNet.UserAnimeList
+public class JikanDotNet.UserAnimeList : BaseJikanRequest
 
 ```
 
