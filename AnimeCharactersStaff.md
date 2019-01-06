@@ -2,7 +2,7 @@
 
 Anime's characters and staff model class.
 ```csharp
-public class JikanDotNet.AnimeCharactersStaff
+public class JikanDotNet.AnimeCharactersStaff: BaseJikanRequest
 
 ```
 
