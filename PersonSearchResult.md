@@ -2,7 +2,7 @@
 
 Model class for result from searching person.
 ```csharp
-public class JikanDotNet.PersonSearchResult
+public class JikanDotNet.PersonSearchResult : BaseJikanRequest
 
 ```
 
