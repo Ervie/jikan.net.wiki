@@ -2,7 +2,7 @@
 
 Season model class
 ```csharp
-public class JikanDotNet.Season
+public class JikanDotNet.Season : BaseJikanRequest
 
 ```
 
