@@ -2,7 +2,7 @@
 
 Anime episodes list model class.
 ```csharp
-public class JikanDotNet.AnimeEpisodes
+public class JikanDotNet.AnimeEpisodes : BaseJikanRequest
 
 ```
 
