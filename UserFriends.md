@@ -2,7 +2,7 @@
 
 User's friends model class.
 ```csharp
-public class JikanDotNet.UserFriends
+public class JikanDotNet.UserFriends : BaseJikanRequest
 
 ```
 
