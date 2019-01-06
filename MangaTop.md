@@ -2,7 +2,7 @@
 
 Model class for anime top.
 ```csharp
-public class JikanDotNet.MangaTop
+public class JikanDotNet.MangaTop : BaseJikanRequest
 
 ```
 
