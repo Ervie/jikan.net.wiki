@@ -2,7 +2,7 @@
 
 Character model class.
 ```csharp
-public class JikanDotNet.Character : IMalEntity
+public class JikanDotNet.Character : BaseJikanRequest, IMalEntity
 
 ```
 
