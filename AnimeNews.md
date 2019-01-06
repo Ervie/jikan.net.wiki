@@ -2,7 +2,7 @@
 
 Anime news list model class.
 ```csharp
-public class JikanDotNet.AnimeNews
+public class JikanDotNet.AnimeNews : BaseJikanRequest
 
 ```
 
