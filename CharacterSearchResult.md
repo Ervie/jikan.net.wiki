@@ -2,7 +2,7 @@
 
 Model class for result from searching characters.
 ```csharp
-public class JikanDotNet.CharacterSearchResult
+public class JikanDotNet.CharacterSearchResult : BaseJikanRequest
 
 ```
 
