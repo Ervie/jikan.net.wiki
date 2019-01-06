@@ -108,6 +108,8 @@
 - <a href="Character">Character</a>
 - <a href="CharacterPictures">CharacterPictures</a>
 - <a href="CharactersTop">CharactersTop</a>
+- <a href="Club">Club</a>
+- <a href="ClubMembers">ClubMembers</a>
 - <a href="ForumTopics">ForumTopics</a>
 - <a href="Magazine">Magazine</a>
 - <a href="Manga">Manga</a>
@@ -147,6 +149,7 @@
 - <a href="AnimeUserUpdate">AnimeUserUpdate</a>
 - <a href="CharacterEntry">CharacterEntry</a>
 - <a href="CharacterTopEntry">CharacterTopEntry</a>
+- <a href="ClubMember">ClubMember</a>
 - <a href="EpisodeVideo">EpisodeVideo</a>
 - <a href="ForumPostSnippet">ForumPostSnippet</a>
 - <a href="Friend">Friend</a>
@@ -204,6 +207,7 @@
 - <a href="AnimeExtension">AnimeExtension</a>
 - <a href="AnimeType">AnimeType</a>
 - <a href="CharacterExtension">CharacterExtension</a>
+- <a href="ClubExtensions">ClubExtensions</a>
 - <a href="GenreSearch">GenreSearch</a>
 - <a href="MangaExtension">MangaExtension</a>
 - <a href="MangaType">MangaType</a>
