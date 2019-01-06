@@ -2,7 +2,7 @@
 
 Manga's picture model class.
 ```csharp
-public class JikanDotNet.MangaPictures
+public class JikanDotNet.MangaPictures : BaseJikanRequest
 
 ```
 
