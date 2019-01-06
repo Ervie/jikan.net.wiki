@@ -2,7 +2,7 @@
 
 Magazine model class.
 ```csharp
-public class JikanDotNet.Magazine : IMalEntity
+public class JikanDotNet.Magazine : BaseJikanRequest, IMalEntity
 
 ```
 
