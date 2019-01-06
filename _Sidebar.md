@@ -100,6 +100,7 @@
 - <a href="AnimeGenre">AnimeGenre</a>
 - <a href="AnimeNews">AnimeNews</a>
 - <a href="AnimePictures">AnimePictures</a>
+- <a href="AnimeReviews">AnimeReviews</a>
 - <a href="AnimeStats">AnimeStats</a>
 - <a href="AnimeTop">AnimeTop</a>
 - <a href="AnimeVideos">AnimeVideos</a>
@@ -113,6 +114,7 @@
 - <a href="MangaGenre">MangaGenre</a>
 - <a href="MangaNews">MangaNews</a>
 - <a href="MangaPictures">MangaPictures</a>
+- <a href="MangaReviews">MangaReviews</a>
 - <a href="MangaStats">MangaStats</a>
 - <a href="MangaTop">MangaTop</a>
 - <a href="MoreInfo">MoreInfo</a>
@@ -134,6 +136,9 @@
 
 - <a href="AnimeEpisode">AnimeEpisode</a>
 - <a href="AnimeListEntry">AnimeListEntry</a>
+- <a href="AnimeReview">AnimeReview</a>
+- <a href="AnimeReviewer">AnimeReviewer</a>
+- <a href="AnimeReviewScores">AnimeReviewScores</a>
 - <a href="AnimeStaffPosition">AnimeStaffPosition</a>
 - <a href="AnimeSubEntry">AnimeSubEntry</a>
 - <a href="AnimeTopEntry">AnimeTopEntry</a>
@@ -148,6 +153,9 @@
 - <a href="MALImageSubItem">MALImageSubItem</a>
 - <a href="MALSubItem">MALSubItem</a>
 - <a href="MangaListEntry">MangaListEntry</a>
+- <a href="MangaReview">MangaReview</a>
+- <a href="MangaReviewer">MangaReviewer</a>
+- <a href="MangaReviewScores">MangaReviewScores</a>
 - <a href="MangaSubEntry">MangaSubEntry</a>
 - <a href="MangaTopEntry">MangaTopEntry</a>
 - <a href="News">News</a>
@@ -156,6 +164,8 @@
 - <a href="PromoVideo">PromoVideo</a>
 - <a href="PublishedManga">PublishedManga</a>
 - <a href="Recommendation">Recommendation</a>
+- <a href="Review">Review</a>
+- <a href="Reviewer">Reviewer</a>
 - <a href="RelatedAnime">RelatedAnime</a>
 - <a href="RelatedManga">RelatedManga</a>
 - <a href="ScoringStatEntry">ScoringStatEntry</a>
