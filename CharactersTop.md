@@ -2,7 +2,7 @@
 
 Model class for most popular characters.
 ```csharp
-public class JikanDotNet.CharactersTop
+public class JikanDotNet.CharactersTop : BaseJikanRequest
 
 ```
 
