@@ -2,7 +2,7 @@
 
 Seasons archive collection model class
 ```csharp
-public class JikanDotNet.SeasonArchives
+public class JikanDotNet.SeasonArchives : BaseJikanRequest
 
 ```
 
