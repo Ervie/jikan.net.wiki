@@ -113,7 +113,7 @@
 - <a href="MangaGenre">MangaGenre</a>
 - <a href="MangaNews">MangaNews</a>
 - <a href="MangaPictures">MangaPictures</a>
-- <a href="MangaListEntry">MangaStats</a>
+- <a href="MangaStats">MangaStats</a>
 - <a href="MangaTop">MangaTop</a>
 - <a href="MoreInfo">MoreInfo</a>
 - <a href="PeopleTop">PeopleTop</a>
