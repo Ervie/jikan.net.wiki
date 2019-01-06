@@ -7,13 +7,13 @@ Before start using jikan.net library, it has to be added to project. You can eit
 ### Package manager
 
 ```
-PM> Install-Package JikanDotNet -Version 1.2.0
+PM> Install-Package JikanDotNet -Version 1.2.2
 ```
 
 ### .NET CLI
 
 ```
->dotnet add package JikanDotNet --version 1.2.0
+>dotnet add package JikanDotNet --version 1.2.2
 ```
 
 Then restore dependencies:
