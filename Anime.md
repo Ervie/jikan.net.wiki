@@ -3,7 +3,7 @@
 
 Anime model class.
 ```csharp
-public class JikanDotNet.Anime : IMalEntity
+public class JikanDotNet.Anime : BaseJikanRequest, IMalEntity
 
 ```
 
