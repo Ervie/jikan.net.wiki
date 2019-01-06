@@ -93,6 +93,7 @@
 ### Main Classes
 
 - <a href="Jikan-Class">Jikan</a>
+- <a href="BaseJikanRequest">BaseJikanRequest</a>
 - <a href="Anime">Anime</a>
 - <a href="AnimeCharactersStaff">AnimeCharactersStaff</a>
 - <a href="AnimeEpisodes">AnimeEpisodes</a>
