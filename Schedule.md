@@ -2,7 +2,7 @@
 
 Model class for schedule of current season.
 ```csharp
-public class JikanDotNet.Schedule
+public class JikanDotNet.Schedule : BaseJikanRequest
 
 ```
 
