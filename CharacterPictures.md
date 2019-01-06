@@ -2,7 +2,7 @@
 
 Character's picture model class.
 ```csharp
-public class JikanDotNet.CharacterPictures
+public class JikanDotNet.CharacterPictures : BaseJikanRequest
 
 ```
 
