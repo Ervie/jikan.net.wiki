@@ -1,14 +1,13 @@
-<document xmlns:msxsl="urn:schemas-microsoft-com:xslt" xmlns:ddue="http://ddue.schemas.microsoft.com/authoring/2003/5" xmlns:xlink="http://www.w3.org/1999/xlink">
-<file name="8c77f2fc-98e9-eb08-9730-b9692676b479" />
 
 # Jikan Class<span id="PageHeader"> </span>
  
 
-**Namespace:** JikanDotNet<br />**Assembly:** JikanDotNet (in JikanDotNet.dll) Version: 1.1.0
-
 ## Constructor Syntax
 
-**C#**<br />
+``` C#
+public Jikan()
+```
+
 ``` C#
 public Jikan(
 	bool useHttps,
@@ -17,7 +16,6 @@ public Jikan(
 ```
 
 #### Parameters
-
  <dl><dt>useHttps</dt>
 <dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System<span class="languageSpecificText"><span class="cs">.</span><span class="vb">.</span><span class="cpp">::</span><span class="nu">.</span><span class="fs">.</span></span>Boolean</a><br />Should client send SSL encrypted requests.</dd>
 <dt>surpressException (Optional)</dt>
@@ -47,16 +45,24 @@ public Jikan(
 | `Task<MoreInfo>` | GetAnimeMoreInfo(`Int64` id) | Return additional information related to anime with given MAL id. | 
 | `Task<AnimeNews>` | GetAnimeNews(`Int64` id) | Return collections of news related to anime with given MAL id. | 
 | `Task<AnimePictures>` | GetAnimePictures(`Int64` id) | Return collections of links to pictures related to anime with given MAL id. | 
+| `Task<Recommendations>` | GetAnimeRecommendations(`Int64` id) | Returns collection of anime recommendation. | 
+| `Task<AnimeReviews>` | GetAnimeReviews(`Int64` id) | Returns collection of anime reviews. | 
+| `Task<AnimeReviews>` | GetAnimeReviews(`Int64` id, `Int32` page) | Returns collection of anime reviews. | 
 | `Task<AnimeStats>` | GetAnimeStatistics(`Int64` id) | Return statistics related to anime with given MAL id. | 
 | `Task<AnimeTop>` | GetAnimeTop() | Return list of top anime. | 
 | `Task<AnimeTop>` | GetAnimeTop(`Int32` page) | Return list of top anime. | 
 | `Task<AnimeTop>` | GetAnimeTop(`TopAnimeExtension` extension) | Return list of top anime. | 
 | `Task<AnimeTop>` | GetAnimeTop(`Int32` page, `TopAnimeExtension` extension = None) | Return list of top anime. | 
+| `Task<AnimeUserUpdates>` | GetAnimeUserUpdates(`Int64` id) | Returns collection of anime user updates. | 
+| `Task<AnimeUserUpdates>` | GetAnimeUserUpdates(`Int64` id, `Int32` page) | Returns collection of anime user updates. | 
 | `Task<AnimeVideos>` | GetAnimeVideos(`Int64` id) | Return collections of videos related to anime with given MAL id. | 
 | `Task<Character>` | GetCharacter(`Int64` id) | Return character with given MAL id. | 
 | `Task<CharacterPictures>` | GetCharacterPictures(`Int64` id) | Return collections of links to pictures related to character with given MAL id. | 
 | `Task<CharactersTop>` | GetCharactersTop() | Return list of most popular characters. | 
 | `Task<CharactersTop>` | GetCharactersTop(`Int32` page) | Return list of most popular characters. | 
+| `Task<Club>` | GetClub(`Int64` id) | Return club's profile information. | 
+| `Task<ClubMembers>` | GetClubMembers(`Int64` id) | Return club's member list. | 
+| `Task<ClubMembers>` | GetClubMembers(`Int64` id, `Int32` page) | Return club's member list. | 
 | `Task<Magazine>` | GetMagazine(`Int64` id) | Returns information about magazine with given MAL id. | 
 | `Task<Magazine>` | GetMagazine(`Int64` id, `Int32` page) | Returns information about magazine with given MAL id. | 
 | `Task<Manga>` | GetManga(`Int64` id) | Return manga with given MAL id. | 
@@ -69,11 +75,16 @@ public Jikan(
 | `Task<MoreInfo>` | GetMangaMoreInfo(`Int64` id) | Return additional information related to manga with given MAL id. | 
 | `Task<MangaNews>` | GetMangaNews(`Int64` id) | Return collections of news related to manga with given MAL id. | 
 | `Task<MangaPictures>` | GetMangaPictures(`Int64` id) | Return collections of links to pictures related to manga with given MAL id. | 
+| `Task<Recommendations>` | GetMangaRecommendations(`Int64` id) | Returns collection of manga recommendation. | 
+| `Task<MangaReviews>` | GetMangaReviews(`Int64` id) | Returns collection of manga reviews. | 
+| `Task<MangaReviews>` | GetMangaReviews(`Int64` id, `Int32` page) | Returns collection of manga reviews. | 
 | `Task<MangaStats>` | GetMangaStatistics(`Int64` id) | Return statistics related to manga with given MAL id. | 
 | `Task<MangaTop>` | GetMangaTop() | Return list of top manga. | 
 | `Task<MangaTop>` | GetMangaTop(`Int32` page) | Return list of top manga. | 
 | `Task<MangaTop>` | GetMangaTop(`TopMangaExtension` extension) | Return list of top manga. | 
 | `Task<MangaTop>` | GetMangaTop(`Int32` page, `TopMangaExtension` extension = None) | Return list of top manga. | 
+| `Task<MangaUserUpdates>` | GetMangaUserUpdates(`Int64` id) | Returns collection of manga user updates. | 
+| `Task<MangaUserUpdates>` | GetMangaUserUpdates(`Int64` id, `Int32` page) | Returns collection of manga user updates. | 
 | `Task<PeopleTop>` | GetPeopleTop() | Return list of most popular people. | 
 | `Task<PeopleTop>` | GetPeopleTop(`Int32` page) | Return list of most popular people. | 
 | `Task<Person>` | GetPerson(`Int64` id) | Return person with given MAL id. | 
@@ -85,6 +96,7 @@ public Jikan(
 | `Task<Season>` | GetSeason() | Return current season preview. | 
 | `Task<Season>` | GetSeason(`Int32` year, `Seasons` season) | Return current season preview. | 
 | `Task<SeasonArchives>` | GetSeasonArchive() | Return list of availaible season to query with `JikanDotNet.Jikan.GetSeason(System.Int32,JikanDotNet.Seasons)` | 
+| `Task<Season>` | GetSeasonLater() | Return season preview for anime with undefined airing season (marked as "Later" on MAL). | 
 | `Task<StatusMetadata>` | GetStatusMetadata() | Return Jikan REST API metadata - status. | 
 | `Task<UserAnimeList>` | GetUserAnimeList(`String` username) | Returns entries on user's anime list. | 
 | `Task<UserAnimeList>` | GetUserAnimeList(`String` username, `Int32` page) | Returns entries on user's anime list. | 
