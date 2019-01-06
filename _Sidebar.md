@@ -103,6 +103,7 @@
 - <a href="AnimeReviews">AnimeReviews</a>
 - <a href="AnimeStats">AnimeStats</a>
 - <a href="AnimeTop">AnimeTop</a>
+- <a href="AnimeUserUpdates">AnimeUserUpdates</a>
 - <a href="AnimeVideos">AnimeVideos</a>
 - <a href="Character">Character</a>
 - <a href="CharacterPictures">CharacterPictures</a>
@@ -117,6 +118,7 @@
 - <a href="MangaReviews">MangaReviews</a>
 - <a href="MangaStats">MangaStats</a>
 - <a href="MangaTop">MangaTop</a>
+- <a href="MangaUserUpdates">MangaUserUpdates</a>
 - <a href="MoreInfo">MoreInfo</a>
 - <a href="PeopleTop">PeopleTop</a>
 - <a href="Person">Person</a>
@@ -142,6 +144,7 @@
 - <a href="AnimeStaffPosition">AnimeStaffPosition</a>
 - <a href="AnimeSubEntry">AnimeSubEntry</a>
 - <a href="AnimeTopEntry">AnimeTopEntry</a>
+- <a href="AnimeUserUpdate">AnimeUserUpdate</a>
 - <a href="CharacterEntry">CharacterEntry</a>
 - <a href="CharacterTopEntry">CharacterTopEntry</a>
 - <a href="EpisodeVideo">EpisodeVideo</a>
@@ -158,6 +161,7 @@
 - <a href="MangaReviewScores">MangaReviewScores</a>
 - <a href="MangaSubEntry">MangaSubEntry</a>
 - <a href="MangaTopEntry">MangaTopEntry</a>
+- <a href="MangaUserUpdate">MangaUserUpdate</a>
 - <a href="News">News</a>
 - <a href="PersonTopEntry">PersonTopEntry</a>
 - <a href="Picture">Picture</a>
@@ -176,6 +180,7 @@
 - <a href="UserAnimeStatistics">UserAnimeStatistics</a>
 - <a href="UserFavoritesSection">UserFavoritesSection</a>
 - <a href="UserMangaStatistics">UserFavoritesSection</a>
+- <a href="UserUpdate">UserUpdate</a>
 - <a href="VoiceActingRole">VoiceActingRole</a>
 - <a href="VoiceActorEntry">VoiceActorEntry</a>
 
