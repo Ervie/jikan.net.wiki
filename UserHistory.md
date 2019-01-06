@@ -2,7 +2,7 @@
 
 User's history model class.
 ```csharp
-public class JikanDotNet.UserHistory
+public class JikanDotNet.UserHistory : BaseJikanRequest
 
 ```
 
