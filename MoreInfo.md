@@ -2,7 +2,7 @@
 
 Extra information stored in "more info" tab.
 ```csharp
-public class JikanDotNet.MoreInfo
+public class JikanDotNet.MoreInfo : BaseJikanRequest
 
 ```
 
