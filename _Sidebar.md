@@ -119,6 +119,7 @@
 - <a href="PeopleTop">PeopleTop</a>
 - <a href="Person">Person</a>
 - <a href="Producer">Producer</a>
+- <a href="Recommendations">Recommendations</a>
 - <a href="Schedule">Schedule</a>
 - <a href="Season">Season</a>
 - <a href="SeasonArchives">SeasonArchives</a>
@@ -154,6 +155,7 @@
 - <a href="Picture">Picture</a>
 - <a href="PromoVideo">PromoVideo</a>
 - <a href="PublishedManga">PublishedManga</a>
+- <a href="Recommendation">Recommendation</a>
 - <a href="RelatedAnime">RelatedAnime</a>
 - <a href="RelatedManga">RelatedManga</a>
 - <a href="ScoringStatEntry">ScoringStatEntry</a>
