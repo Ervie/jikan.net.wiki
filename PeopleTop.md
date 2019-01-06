@@ -2,7 +2,7 @@
 
 Model class for people top.
 ```csharp
-public class JikanDotNet.PeopleTop
+public class JikanDotNet.PeopleTop : BaseJikanRequest
 
 ```
 
