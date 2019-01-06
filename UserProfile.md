@@ -2,7 +2,7 @@
 
 User's profile model class.
 ```csharp
-public class JikanDotNet.UserProfile
+public class JikanDotNet.UserProfile : BaseJikanRequest
 
 ```
 
