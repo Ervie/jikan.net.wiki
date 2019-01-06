@@ -2,7 +2,7 @@
 
 Manga characters list model class.
 ```csharp
-public class JikanDotNet.MangaCharacters
+public class JikanDotNet.MangaCharacters : BaseJikanRequest
 
 ```
 
