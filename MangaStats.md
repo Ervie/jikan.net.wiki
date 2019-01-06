@@ -2,7 +2,7 @@
 
 Manga related statistics model class.
 ```csharp
-public class JikanDotNet.MangaStats
+public class JikanDotNet.MangaStats : BaseJikanRequest
 
 ```
 
