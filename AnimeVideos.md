@@ -2,7 +2,7 @@
 
 Anime related videos list model class.
 ```csharp
-public class JikanDotNet.AnimeVideos
+public class JikanDotNet.AnimeVideos : BaseJikanRequest
 
 ```
 
