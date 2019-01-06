@@ -2,7 +2,7 @@
 
 Studio model class.
 ```csharp
-public class JikanDotNet.AnimeGenre : IMalEntity
+public class JikanDotNet.AnimeGenre : BaseJikanRequest, IMalEntity
 
 ```
 
