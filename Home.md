@@ -57,7 +57,7 @@ Welcome to the jikan.net wiki!
 
 - <a href="GetSeason">GetSeason</a>
 - <a href="GetSeasonArchive">GetSeasonArchive</a>
-- GetSeasonLater
+- <a href="GetSeasonLater">GetSeasonLater</a>
 
 ### Search
 
