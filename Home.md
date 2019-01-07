@@ -27,7 +27,7 @@ Welcome to the jikan.net wiki!
 ### Club
 
 - <a href="GetClub">GetClub</a>
-- GetClubMembers
+- <a href="GetClubMembers">GetClubMembers</a>
 
 ### Manga
 
