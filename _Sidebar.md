@@ -27,7 +27,8 @@
 - <a href="GetCharacterPictures">GetCharacterPictures</a>
 
 ### Club
-- GetClub
+
+- <a href="GetClub">GetClub</a>
 - GetClubMembers
 
 ### Manga
