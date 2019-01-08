@@ -40,7 +40,7 @@
 - <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetMangaRecommendations">GetMangaRecommendations</a>
-- GetMangaReviews
+- <a href="GetMangaReviews">GetMangaReviews</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
 - GetMangaUserUpdates
 
