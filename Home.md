@@ -14,7 +14,7 @@ Welcome to the jikan.net wiki!
 - <a href="GetAnimeNews">GetAnimeNews</a>
 - <a href="GetAnimePictures">GetAnimePictures</a>
 - <a href="GetAnimeRecommendations">GetAnimeRecommendations</a>
-- GetAnimeReviews
+- <a href="GetAnimeReviews">GetAnimeReviews</a>
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
 - GetAnimeUserUpdates
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
@@ -38,7 +38,7 @@ Welcome to the jikan.net wiki!
 - <a href="GetMangaNews">GetMangaNews</a>
 - <a href="GetMangaPictures">GetMangaPictures</a>
 - <a href="GetMangaRecommendations">GetMangaRecommendations</a>
-- GetMangaReviews
+- <a href="GetMangaReviews">GetMangaReviews</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
 - GetMangaUserUpdates
 
