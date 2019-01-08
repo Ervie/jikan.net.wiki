@@ -16,7 +16,7 @@
 - <a href="GetAnimeNews">GetAnimeNews</a>
 - <a href="GetAnimePictures">GetAnimePictures</a>
 - <a href="GetAnimeRecommendations">GetAnimeRecommendations</a>
-- GetAnimeReviews
+- <a href="GetAnimeReviews">GetAnimeReviews</a>
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
 - GetAnimeUserUpdates
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
