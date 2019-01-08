@@ -16,7 +16,7 @@ Welcome to the jikan.net wiki!
 - <a href="GetAnimeRecommendations">GetAnimeRecommendations</a>
 - <a href="GetAnimeReviews">GetAnimeReviews</a>
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
-- GetAnimeUserUpdates
+- <a href="GetAnimeUserUpdates">GetAnimeUserUpdates</a>
 - <a href="GetAnimeVideos">GetAnimeVideos</a>
 
 ### Characters
@@ -40,7 +40,7 @@ Welcome to the jikan.net wiki!
 - <a href="GetMangaRecommendations">GetMangaRecommendations</a>
 - <a href="GetMangaReviews">GetMangaReviews</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
-- GetMangaUserUpdates
+- <a href="GetMangaUserUpdates">GetMangaUserUpdates</a>
 
 ### People
 
