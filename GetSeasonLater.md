@@ -1,6 +1,6 @@
 ## GetSeasonLater
 
-Returns collections of anime previews for titles without airing date. This method parses item data by ID from ``https://myanimelist.net/anime/season/later``
+Returns collections of anime previews for titles without airing date. This method parses item data from ``https://myanimelist.net/anime/season/later``
 
 ### Parameters
 
