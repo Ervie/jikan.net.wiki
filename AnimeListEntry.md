@@ -10,6 +10,7 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `AiringStatus` | AiringStatus | Current airing status of anime. | 
 | `Nullable<Int32>` | Days | Time user has been watching anime. | 
 | `Nullable<DateTime>` | EndDate | End date of anime airing. | 
 | `Nullable<Boolean>` | HasEpisodeVideo | Does anime have episode video. | 
@@ -29,4 +30,5 @@ Properties
 | `String` | VideoUrl | Anime's video URL. | 
 | `Nullable<Int32>` | WatchedEpisodes | Anime's episodes count watched by the user. | 
 | `Nullable<DateTime>` | WatchEndDate | End date of user watching. | 
+| `UserAnimeListExtension` | WatchingStatus | Current user's watching status of anime. | 
 | `Nullable<DateTime>` | WatchStartDate | Start date of user watching. | 
