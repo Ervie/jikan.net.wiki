@@ -15,7 +15,7 @@ Return club's member list. This method parses item data by ID from ``https://mya
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `Int64` | id | MAL id of the club. | 
-| `Int32` | page | Index of page folding 36 records of top ranging (e.g. 1 will return first 36 records, 2 will return record from 37 to 72 etc.) | 
+| `Int32` | page | Index of page folding 36 records of user list (e.g. 1 will return first 36 records, 2 will return record from 37 to 72 etc.) | 
 
 ### Usage
 
