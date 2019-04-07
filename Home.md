@@ -2,6 +2,7 @@ Welcome to the jikan.net wiki!
 
 <a href="Getting-Started">Getting started</a>
 
+<a href="Using-own-instance-of-Jikan">Using own instance of Jikan</a>
 ## Available methods
 
 ### Anime
