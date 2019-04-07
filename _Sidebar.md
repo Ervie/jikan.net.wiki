@@ -3,6 +3,7 @@
 <a href="https://github.com/Ervie/jikan.net/wiki/">Home Page</a>
 
 <a href="Getting-Started">Getting started</a>
+<a href="Using-own-instance-of-Jikan">Using own instance of Jikan</a>
 
 ## Methods
 
