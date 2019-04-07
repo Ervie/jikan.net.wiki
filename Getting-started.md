@@ -7,13 +7,13 @@ Before start using jikan.net library, it has to be added to project. You can eit
 ### Package manager
 
 ```
-PM> Install-Package JikanDotNet -Version 1.2.4
+PM> Install-Package JikanDotNet
 ```
 
 ### .NET CLI
 
 ```
->dotnet add package JikanDotNet --version 1.2.4
+>dotnet add package JikanDotNet
 ```
 
 Then restore dependencies:
@@ -29,7 +29,7 @@ To be able to call requests, `Jikan' object has to be initialized first. For mor
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 ```
 
 ### VB.NET
@@ -38,7 +38,7 @@ IJikan jikan = new Jikan(true);
 Dim jikan As Jikan
 
 ' Initialize JikanWrapper
-jikan = New Jikan(True)
+jikan = New Jikan()
 ```
 
 Jikan.net can be also registered for dependency injection:
