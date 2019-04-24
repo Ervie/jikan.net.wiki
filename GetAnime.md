@@ -15,9 +15,9 @@ Return anime with given MAL id. This method parses item data by ID from ``https:
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 // Send request for "Cowboy Bebop" anime
-Anime cowboyBebop = jikan.GetAnime(1).Result;
+Anime cowboyBebop = await jikan.GetAnime(1);
 
 // Output -> "Cowboy Bebop"
 Console.WriteLine(cowboyBebop.Title);
