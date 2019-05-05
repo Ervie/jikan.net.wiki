@@ -1,6 +1,6 @@
 ## `TimePeriod`
 
-Model class for time periods, e. g. dates of start and end manga publishing.
+Model class for time periods, e. g. dates of start and end of manga publishing or anime airing.
 ```csharp
 public class JikanDotNet.TimePeriod
 
