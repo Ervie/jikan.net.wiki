@@ -41,17 +41,38 @@ Dim jikan As Jikan
 jikan = New Jikan()
 ```
 
-Jikan.net can be also registered for dependency injection:
+## Dependency Injection
+
+Jikan.net can be also registered for dependency injection libraries:
 
 ### Autofac
 
 ```csharp
-builder.RegisterType<Jikan>().As<IJikan>();
+public class YourModule: Module
+{
+    public override void Load(ContainerBuilder builder)
+    {
+         builder.RegisterType<Jikan>().As<IJikan>();
+    }
+}
+```
+
+### Ninject
+
+```csharp
+public class YourModule: NinjectModule
+{
+    public override void Load()
+    {
+        builder.Bind<IJikan>().To<Jikan>();
+    }
+}
 ```
 
 ### Microsoft.Extensions
 
 ```csharp
 var services = new ServiceCollection()
-    .AddSingleton<Jikan>();
+    .AddSingleton<IJikan, Jikan>()
+    .BuildServiceProvider();
 ```
