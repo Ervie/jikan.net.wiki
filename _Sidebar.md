@@ -6,6 +6,8 @@
 
 <a href="Using-own-instance-of-Jikan">Using own instance of Jikan</a>
 
+<a href="Working-with-Winforms">Winforms issue</a>
+
 ## Methods
 
 ### Anime
