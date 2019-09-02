@@ -33,7 +33,7 @@ If user does not pass the `scheduledDay` parameter, the method will return the s
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for schedule
 Schedule schedule = await jikan.GetSchedule();
