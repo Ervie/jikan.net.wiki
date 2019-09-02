@@ -14,7 +14,7 @@ No parameters. Return information about every weekday.
 | --- | --- | --- | 
 | `ScheduledDay` | scheduledDay | Scheduled day to filter by. | 
 
-### Selecting season
+### Selecting day of the week
 
 If user does not pass the `scheduledDay` parameter, the method will return the schedule for all days of the week. To limit requested data, the user may use pass argument of <a href="https://github.com/Ervie/jikan.net/wiki/ScheduledDay">ScheduledDay</a> enum type. List of possible values:
 
