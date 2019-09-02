@@ -53,7 +53,7 @@ foreach (var other in schedule.Other)
 // Send request for Sunday schedule
 schedule = await jikan.GetSchedule(ScheduledDay.Sunday);
 
-// Print title of each anime airing on monday
+// Print title of each anime airing on Sunday
 foreach (var sundayAnime in schedule.Sunday)
 {
 	Console.WriteLine(sundayAnime.Title);
