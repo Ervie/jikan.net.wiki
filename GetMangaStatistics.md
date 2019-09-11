@@ -15,10 +15,10 @@ Returns statistics related to mangawith given MAL id. This method parses item da
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for statistics of "Berserk" manga 
-MangaStats berserkStats = jikan.GetMangaStatistics(2).Result;
+MangaStats berserkStats = await jikan.GetMangaStatistics(2);
 
 // Print statistics to output.
 Console.WriteLine("Completed by " + berserkStats.Completed + " users");
