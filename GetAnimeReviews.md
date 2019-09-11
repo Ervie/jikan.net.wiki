@@ -25,7 +25,7 @@ Returns collection of anime reviews.. This method parses item data by ID from ``
 IJikan jikan = new Jikan();
 
 // Send request for revies of "Cowboy Bebop" anime
-AnimeReviews bebopReviews = jikan.GetAnimeReviews(1).Result;
+AnimeReviews bebopReviews = await jikan.GetAnimeReviews(1);
 
 // Print reviewer username, overall score and helpful count of each review
 foreach (var review in bebopReviews.Reviews)
@@ -34,7 +34,7 @@ foreach (var review in bebopReviews.Reviews)
 }
 
 // Send request for revies of "Cowboy Bebop" anime, second page
-bebopReviews = jikan.GetAnimeReviews(1, 2).Result;
+bebopReviews = await jikan.GetAnimeReviews(1, 2);
 ```
 
 ## AnimeReviews Object Properties
