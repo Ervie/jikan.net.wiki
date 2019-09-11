@@ -15,7 +15,7 @@ Returns collections of links to pictures related to anime with given MAL id. Thi
 
 ```csharp
 // Send request for episodes of "Cowboy Bebop" pictures
-AnimePictures pictures = jikan.GetAnimePictures(1).Result;
+AnimePictures pictures = await jikan.GetAnimePictures(1);
 
 // Print link to every picture.
 foreach (Picture picture in pictures.Pictures)
