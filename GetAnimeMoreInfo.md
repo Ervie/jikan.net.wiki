@@ -14,10 +14,10 @@ Returns additional information related to anime with given MAL id. This method p
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for more info of "Cowboy Bebop"
-MoreInfo moreInfo = jikan.GetAnimeMoreInfo(1).Result;
+MoreInfo moreInfo = await jikan.GetAnimeMoreInfo(1);
 
 // Output -> "Suggested Order..."
 Console.WriteLine("Additional info:" + moreInfo.Info);
