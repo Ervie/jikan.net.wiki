@@ -31,10 +31,10 @@ By default `GetUserHistory` returns information about updates related to both an
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for history of user "Ervelan"
-UserHistory userHistory = jikan.GetUserHistory("Ervelan").Result;
+UserHistory userHistory = await jikan.GetUserHistory("Ervelan");
 
 // Print title of each anime/manga and related incerement.
 foreach (var historyEntry in userHistory.History)
