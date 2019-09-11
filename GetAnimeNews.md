@@ -15,7 +15,7 @@ Returns collections of news related to anime with given MAL id. This method pars
 
 ```csharp
 // Send request for episodes of "Cowboy Bebop" pictures
-AnimeNews news = jikan.GetAnimeNews(1).Result;
+AnimeNews news = await jikan.GetAnimeNews(1);
 
 // Print date of each news
 foreach (News newsEntry in news.News)
