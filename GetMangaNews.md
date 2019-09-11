@@ -15,10 +15,10 @@ Returns collections of news related to mangawith given MAL id. This method parse
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for "Berserk" news
-MangaNews berserjNews = jikan.GetMangaNews(2).Result;
+MangaNews berserjNews = await jikan.GetMangaNews(2);
 
 // Print date of each news
 foreach (News newsEntry in news.News)
