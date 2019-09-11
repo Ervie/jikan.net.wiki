@@ -14,9 +14,9 @@ Returns collections of forum topics related to anime with given MAL id. This met
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 // Send request for forum topics of "Cowboy Bebop"
-ForumTopics forumTopics = jikan.GetAnimeForumTopics(1).Result;
+ForumTopics forumTopics = await jikan.GetAnimeForumTopics(1);
 
 // Post each topic title and date of creation
 foreach (var topic in forumTopics.Topics)
