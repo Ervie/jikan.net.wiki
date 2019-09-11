@@ -48,7 +48,7 @@ By default, method return list of anime with highest ranking. User can change re
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for anime ranking (highest rating).
 AnimeTop topAnimeList = await jikan.GetAnimeTop();
@@ -66,7 +66,7 @@ topAnimeList = await jikan.GetAnimeTop(2);
 topAnimeList = await jikan.GetAnimeTop(TopAnimeExtension.TopAiring);
 
 // Send request for second page of most popular anime.
-topAnimeList = jikan.GetAnimeTop(2, TopAnimeExtension.TopPopularity).Result;
+topAnimeList = await jikan.GetAnimeTop(2, TopAnimeExtension.TopPopularity);
 ```
 
 ## AnimeTop Properties
