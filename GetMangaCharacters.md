@@ -14,10 +14,10 @@ Returns collections of characters appearing in manga with given MAL id. This met
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for "Berserk" characters
-MangaCharacters berserkCharacters = jikan.GetMangaCharacters(1).Result;
+MangaCharacters berserkCharacters = await jikan.GetMangaCharacters(1);
 
 // Print all characters names and their role (main or supporting).
 foreach (var character in berserkCharacters.Characters)
