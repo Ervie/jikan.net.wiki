@@ -22,9 +22,9 @@ Return collection of episodes from anime with given MAL id. This method parses i
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 // Send request for episodes of "Cowboy Bebop" anime
-AnimeEpisodes episodes = jikan.GetAnimeEpisodes(1).Result;
+AnimeEpisodes episodes = await jikan.GetAnimeEpisodes(1);
 
 // Output -> "1"
 Console.WriteLine("Last page: " + episodes.EpisodesLastPage);
@@ -40,7 +40,7 @@ Some anime have too much episodes to send smoothly over one request. Episodes ar
 
 ```csharp
 // Send request for episodes of "One Piece" anime -> loads data of episodes from 1 to 100
-AnimeEpisodes onePieceEpisodes = jikan.GetAnimeEpisodes(21).Result;
+AnimeEpisodes onePieceEpisodes = await jikan.GetAnimeEpisodes(21);
 
 // Send request for episodes of "One Piece" anime -> loads data of episodes from 1 to 100
 onePieceEpisodes = jikan.GetAnimeEpisodes(21,1).Result;
