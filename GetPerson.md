@@ -14,9 +14,9 @@ Return person with given MAL id. This method parses item data by ID from ``https
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 // Send request for Hayao Miyazaki
-Person hayaoMiyazaki = jikan.GetPerson(1870).Result;
+Person hayaoMiyazaki = await jikan.GetPerson(1870);
 
 // List Miyazaki anime on output
 foreach (var staffPosition in hayaoMiyazaki.AnimeStaffPositions)
