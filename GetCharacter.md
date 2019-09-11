@@ -14,9 +14,9 @@ Return character with given MAL id. This method parses item data by ID from ``ht
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 // Send request for Lain Iwakura
-Character lainIwakura = jikan.GetCharacter(2219).Result;
+Character lainIwakura = await jikan.GetCharacter(2219);
 
 // List Lain's voice actresses with their respective languages
 foreach (var voiceActor in lainIwakura.VoiceActors)
