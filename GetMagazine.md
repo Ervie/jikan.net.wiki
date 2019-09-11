@@ -21,10 +21,10 @@ Returns information about magazinewith given MAL id. This method parses item dat
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for "Young Animal" magazine.
-Magazine magazine = jikan.GetMagazine(2).Result;
+Magazine magazine = await jikan.GetMagazine(2);
 
 // Output -> "Young Animal"
 Console.WriteLine(magazine.Metadata.Name);
@@ -36,7 +36,7 @@ foreach (var manga in magazine.Manga)
 }
 
 // Send request for "Shonen Jump" (and their manga listed on positions 101-200)
-magazine = jikan.GetMagazine(83, 2).Result;
+magazine = await jikan.GetMagazine(83, 2);
 ```
 
 ## Magazine Properties
