@@ -14,10 +14,10 @@ Returns additional information related to manga with given MAL id. This method p
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for more info of "Berserk" manga.
-MoreInfo berserkMoreInfo = jikan.GetMangaMoreInfo(2).Result;
+MoreInfo berserkMoreInfo = await jikan.GetMangaMoreInfo(2);
 
 // Output -> "Berserk: The Prototype (1988)"
 Console.WriteLine("Additional info:" + moreInfo.Info);
