@@ -24,13 +24,18 @@ Returns list of results related to search. This method parses item data by query
 | `String` | query | Search query. | 
 | `MangaSearchConfig` | searchConfig | List of result related to search query. | 
 
-#### SearchManga(`String` query,  `Int32` page, `MangaSearchConfig` searchConfig)
+#### SearchManga(`MangaSearchConfig` searchConfig)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | query | Search query. | 
-| `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
 | `MangaSearchConfig` | searchConfig | List of result related to search query. | 
+
+#### SearchManga(`MangaSearchConfig` searchConfig, `Int32` page)
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `MangaSearchConfig` | searchConfig | List of result related to search query. | 
+| `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
 
 ### Filtering
 
@@ -95,8 +100,11 @@ mangaSearchConfig = new MangaSearchConfig()
 	Rating = AgeRating.RX
 };
 
-// Send request to search manga with "xxx" key word, adult anime only, second page of results
-mangaSearchResult = await jikan.SearchManga("xxx", 2, mangaSearchConfig);
+// Send request to search adult manga only
+mangaSearchResult = await jikan.SearchManga(mangaSearchConfig);
+
+// Send request to search adult manga only, second page of results
+mangaSearchResult = await jikan.SearchManga(mangaSearchConfig, 2);
 ```
 
 ## MangaSearchResult ResultProperties
