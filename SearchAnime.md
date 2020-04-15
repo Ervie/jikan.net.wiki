@@ -24,13 +24,19 @@ Returns list of results related to search. This method parses item data by query
 | `String` | query | Search query. | 
 | `AnimeSearchConfig` | searchConfig | List of result related to search query. | 
 
-#### SearchAnime(`String` query,  `Int32` page, `AnimeSearchConfig` searchConfig)
+
+#### SearchAnime(`AnimeSearchConfig` searchConfig)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | query | Search query. | 
-| `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
 | `AnimeSearchConfig` | searchConfig | List of result related to search query. | 
+
+#### SearchAnime(`AnimeSearchConfig` searchConfig, `Int32` page)
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `AnimeSearchConfig` | searchConfig | List of result related to search query. | 
+| `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
 
 ### Filtering
 
@@ -95,8 +101,11 @@ animeSearchConfig = new AnimeSearchConfig()
 	Rating = AgeRating.RX
 };
 
-// Send request to search anime with "xxx" key word, adult anime only, second page of results
-animeSearchResult = await jikan.SearchAnime("xxx", 2, animeSearchConfig);
+// Send request to search adult anime only
+animeSearchResult = await jikan.SearchAnime(animeSearchConfig);
+
+// Send request to search adult anime only, second page of results
+animeSearchResult = await jikan.SearchAnime(animeSearchConfig, 2);
 ```
 
 ## AnimeSearchResult ResultProperties
