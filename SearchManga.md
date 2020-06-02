@@ -115,7 +115,7 @@ mangaSearchResult = await jikan.SearchManga(mangaSearchConfig);
 mangaSearchResult = await jikan.SearchManga(mangaSearchConfig, 2);
 
 // Send request for search manga with "samurai" key word, adult manga only, second page of results
-mangaSearchResult = await jikan.SearchManga("samurai" 2, mangaSearchConfig);
+mangaSearchResult = await jikan.SearchManga("samurai", 2, mangaSearchConfig);
 ```
 
 ## MangaSearchResult ResultProperties
