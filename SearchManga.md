@@ -37,6 +37,14 @@ Returns list of results related to search. This method parses item data by query
 | `MangaSearchConfig` | searchConfig | List of result related to search query. | 
 | `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
 
+#### SearchManga(`String` query, `Int32` page, `MangaSearchConfig` searchConfig)
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | query | Search query. | 
+| `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
+| `MangaSearchConfig` | searchConfig | List of result related to search query. | 
+
 ### Filtering
 
 By default `SearchManga` search in all accessible manga. It is possible to filter returned entries using overload method  by defining `MangaSearchConfig` object and passing it to `SearchManga` method. Schema: 
@@ -105,6 +113,9 @@ mangaSearchResult = await jikan.SearchManga(mangaSearchConfig);
 
 // Send request to search adult manga only, second page of results
 mangaSearchResult = await jikan.SearchManga(mangaSearchConfig, 2);
+
+// Send request for search manga with "samurai" key word, adult manga only, second page of results
+mangaSearchResult = await jikan.SearchManga("samurai" 2, mangaSearchConfig);
 ```
 
 ## MangaSearchResult ResultProperties
