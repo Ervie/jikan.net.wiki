@@ -38,6 +38,14 @@ Returns list of results related to search. This method parses item data by query
 | `AnimeSearchConfig` | searchConfig | List of result related to search query. | 
 | `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
 
+#### SearchAnime(`String` query, `Int32` page, `AnimeSearchConfig` searchConfig)
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | query | Search query. | 
+| `Int32` | page | Index of page folding 50 records of top ranging (e.g. 1 will return first 50 records, 2 will return record from 51 to 100 etc.) | 
+| `AnimeSearchConfig` | searchConfig | List of result related to search query. | 
+
 ### Filtering
 
 By default `SearchAnime` search in all accessible anime. It is possible to filter returned entries using overload method  by defining `AnimeSearchConfig` object and passing it to `SearchAnime` method. Schema: 
@@ -106,6 +114,9 @@ animeSearchResult = await jikan.SearchAnime(animeSearchConfig);
 
 // Send request to search adult anime only, second page of results
 animeSearchResult = await jikan.SearchAnime(animeSearchConfig, 2);
+
+// Send request to search anime with "samurai" key word, adult anime only, second page of results
+animeSearchResult = await jikan.SearchAnime("samurai" 2, animeSearchConfig);
 ```
 
 ## AnimeSearchResult ResultProperties
