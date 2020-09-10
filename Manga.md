@@ -12,7 +12,7 @@ Properties
 | --- | --- | --- | 
 | `ICollection<MALSubItem>` | Authors | Manga's authors numerically indexed with array values. | 
 | `String` | Background | Manga's background info. Return null if don't have any. | 
-| `String` | Chapters | Manga's chapter count. | 
+| `Nullable<Int32>` | Chapters | Manga's chapter count. | 
 | `Nullable<Int32>` | Favorites | Manga favourite count on MyAnimeList. | 
 | `ICollection<MALSubItem>` | Genres | Manga's genres numerically indexed with array values. | 
 | `String` | ImageURL | Manga's image URL | 
@@ -34,4 +34,4 @@ Properties
 | `String` | TitleJapanese | Title of the manga in English. | 
 | `ICollection<String>` | TitleSynonyms | Manga's multiple titles (if any). Return null if there is none. | 
 | `String` | Type | Manga type (e. g. "Manga", "Light Novel"). | 
-| `String` | Volumes | Manga's volume count. | 
+| `Nullable<Int32>` | Volumes | Manga's volume count. | 
