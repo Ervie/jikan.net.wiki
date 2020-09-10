@@ -12,7 +12,7 @@ Properties
 | --- | --- | --- | 
 | `Nullable<DateTime>` | AiringStart | Date when anime started/will start airing. | 
 | `Nullable<Boolean>` | Continued | Is anime continuing from last season. | 
-| `String` | Episodes | Anime's episode count. | 
+| `Nullable<Int32>` | Episodes | Anime's episode count. | 
 | `ICollection<MALSubItem>` | Genres | Anime's genres numerically indexed with array values. | 
 | `String` | ImageURL | Anime's image URL | 
 | `Nullable<Boolean>` | Kids | Is anime suitable for kids. | 
