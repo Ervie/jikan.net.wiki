@@ -17,7 +17,7 @@ Properties
 | `String` | Broadcast | Anime broadcast day and timings (usually JST). | 
 | `String` | Duration | Anime's duration per episode. | 
 | `ICollection<String>` | EndingTheme | Anime's ending themes numerically indexed with array values. | 
-| `String` | Episodes | Anime's episode count. | 
+| `Nullable<Int32>` | Episodes | Anime's episode count. | 
 | `Nullable<Int32>` | Favorites | Anime favourite count on MyAnimeList. | 
 | `ICollection<MALSubItem>` | Genres | Anime's genres numerically indexed with array values. | 
 | `String` | ImageURL | Anime's image URL | 
