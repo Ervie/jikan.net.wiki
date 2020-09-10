@@ -20,4 +20,4 @@ Properties
 | `String` | Title | Title of the manga. | 
 | `String` | Type | Manga type (e. g. "TV", "Movie"). | 
 | `String` | Url | URL to manga page. | 
-| `String` | Volumes | Manga's volume count. | 
+| `Nullable<Int32>` | Volumes | Manga's volume count. | 
