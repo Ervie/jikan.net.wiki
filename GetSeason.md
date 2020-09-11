@@ -33,10 +33,10 @@ List of valid seasons can be accessed with <a href="https://github.com/Ervie/jik
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+IJikan jikan = new Jikan();
 
 // Send request for current season.
-Season season = jikan.GetSeason().Result;
+Season season = await jikan.GetSeason();
 
 // Print season basic information
 Console.WriteLine("Season : " + season.SeasonYear + " " + season.SeasonName);
