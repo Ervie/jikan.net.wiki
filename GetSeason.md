@@ -12,7 +12,7 @@ No parameters. Return information about current season.
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Int32` | year| Year of selected season. | 
+| `Int32` | year| Year of selected season. Should be a value between 1000 and 9999. | 
 | `Seasons` | season| Selected season. | 
 
 ### Selecting season
