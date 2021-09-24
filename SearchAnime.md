@@ -54,7 +54,7 @@ By default `SearchAnime` search in all accessible anime. It is possible to filte
 | --- | --- | --- | 
 | `Nullable<DateTime>` | EndDate | Filter end date of results. | 
 | `Boolean` | GenreIncluded | If true, search anime of genres included in Genres If false, exlude genres included from Genres from search result. | 
-| <a href="https://github.com/Ervie/jikan.net/wiki/GenreSearch">`ICollection<GenreSearch>`</a> | Genres | Genres to seach/exclude. | 
+| <a href="https://github.com/Ervie/jikan.net/wiki/AnimeGenreSearch">`ICollection<AnimeGenreSearch>`</a> | Genres | Genres to seach/exclude. | 
 | <a href="https://github.com/Ervie/jikan.net/wiki/AgeRating">`AgeRating`</a> | Rating | Age rating. | 
 | `Nullable<Int32>` | Score | Minimum score results (1-10). | 
 | `Nullable<DateTime>` | StartDate | Filter start date of results. | 
@@ -88,7 +88,7 @@ animeSearchResult = await jikan.SearchAnime("gundam", animeSearchConfig);
 
 animeSearchConfig = new AnimeSearchConfig()
 {
-	Genres = { GenreSearch.Action, GenreSearch.Adventure },
+	Genres = { AnimeGenreSearch.Action, AnimeGenreSearch.Adventure },
 	GenreIncluded = true
 };
 
@@ -97,7 +97,7 @@ animeSearchResult = await jikan.SearchAnime("samurai", animeSearchConfig);
 
 animeSearchConfig = new AnimeSearchConfig()
 {
-	Genres = { GenreSearch.Mecha, GenreSearch.Romance },
+	Genres = { AnimeGenreSearch.Mecha, AnimeGenreSearch.Romance },
 	GenreIncluded = false
 };
 
