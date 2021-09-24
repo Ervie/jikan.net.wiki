@@ -210,11 +210,12 @@
 - <a href="AgeRating">AgeRating</a>
 - <a href="AiringStatus">Status</a>
 - <a href="AnimeExtension">AnimeExtension</a>
+- <a href="AnimeGenreSearch">AnimeGenreSearch</a>
 - <a href="AnimeType">AnimeType</a>
 - <a href="CharacterExtension">CharacterExtension</a>
 - <a href="ClubExtensions">ClubExtensions</a>
-- <a href="GenreSearch">GenreSearch</a>
 - <a href="MangaExtension">MangaExtension</a>
+- <a href="MangaGenreSearch">MangaGenreSearch</a>
 - <a href="MangaType">MangaType</a>
 - <a href="PersonExtension">PersonExtension</a>
 - <a href="ScheduledDay">ScheduledDay</a>
