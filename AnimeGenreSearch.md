@@ -51,7 +51,7 @@ Enum
 | `41` | Suspense | Suspense. | 
 | `42` | Seinen | Seinen. | 
 | `43` | Josei | Josei. | 
-| `44` | AwardWinning | Award winning. |
-| `45` | Gourmet | Gourmet. |
-| `45` | WorkLife | Work life. |
-| `45` | Erotica | Erotica. |
+| `46` | AwardWinning | Award winning. |
+| `47` | Gourmet | Gourmet. |
+| `48` | WorkLife | Work life. |
+| `49` | Erotica | Erotica. |
