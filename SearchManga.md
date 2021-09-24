@@ -53,7 +53,7 @@ By default `SearchManga` search in all accessible manga. It is possible to filte
 | --- | --- | --- | 
 | `Nullable<DateTime>` | EndDate | Filter end date of results. | 
 | `Boolean` | GenreIncluded | If true, search manga of genres included in Genres. If false, exlude genres included from Genres from search result. | 
-| <a href="https://github.com/Ervie/jikan.net/wiki/GenreSearch">`ICollection<GenreSearch>`</a> | Genres | Genres to seach/exclude. | 
+| <a href="https://github.com/Ervie/jikan.net/wiki/MangaGenreSearch">`ICollection<MangaGenreSearch>`</a> | Genres | Genres to seach/exclude. | 
 | <a href="https://github.com/Ervie/jikan.net/wiki/AgeRating">`AgeRating`</a> | Rating | Age rating. | 
 | `Nullable<Int32>` | Score | Minimum score results (1-10). | 
 | `Nullable<DateTime>` | StartDate | Filter start date of results. | 
@@ -87,7 +87,7 @@ mangaSearchResult = await jikan.SearchManga("gundam", mangaSearchConfig);
 
 mangaSearchConfig = new MangaSearchConfig()
 {
-	Genres = { GenreSearch.Mecha, GenreSearch.Adventure },
+	Genres = { MangaGenreSearch.Mecha, MangaGenreSearch.Adventure },
 	GenreIncluded = true
 };
 
@@ -96,7 +96,7 @@ mangaSearchResult = await jikan.SearchManga("samurai", mangaSearchConfig);
 
 mangaSearchConfig = new MangaSearchConfig()
 {
-	Genres = { GenreSearch.Ecchi, GenreSearch.Game },
+	Genres = { MangaGenreSearch.Ecchi, MangaGenreSearch.Game },
 	GenreIncluded = false
 };
 
