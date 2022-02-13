@@ -4,8 +4,10 @@ Welcome to the jikan.net wiki!
 
 <a href="Using-own-instance-of-Jikan">Using own instance of Jikan</a>
 
-<a href="Issue-with-Winforms">Winforms issue</a>
+<a href="Migrating-from-1.x-to-2.0">Migrating to version 2.0</a>
 ## Available methods
+
+**Important - current documentation is for versions 1.x of library and is largely obsolete (although most of the endpoints overlaps). In the future, it will be either updated or moved to external documentation link.**
 
 ### Anime
 
@@ -96,100 +98,55 @@ Welcome to the jikan.net wiki!
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan(true);
+var jikan = new Jikan();
 
 // Send request for "Cowboy Bebop" anime
-Anime cowboyBebop = jikan.GetAnime(1).Result;
+Anime cowboyBebop = await jikan.GetAnimeAsync(1);
 
 // Output -> "Cowboy Bebop"
-Console.WriteLine(cowboyBebop.Title);
+Console.WriteLine(cowboyBebop.Data.Title);
 // Output -> "TV"
-Console.WriteLine(cowboyBebop.Type);
+Console.WriteLine(cowboyBebop.Data.Type);
 // Output -> "R - 17+ (violence & profanity)"
-Console.WriteLine(cowboyBebop.Rating);
+Console.WriteLine(cowboyBebop.Data.Rating);
 
 
 // Send request for "Berserk" manga
-Manga berserkManga = jikan.GetManga(2).Result;
+var berserkManga = await jikan.GetMangaAsync(2);
 
 // Output -> "Berserk"
-Console.WriteLine(berserkManga.Title);
+Console.WriteLine(berserkManga.Data.Title);
 // Output -> "Publishing"
-Console.WriteLine(berserkManga.Status);
+Console.WriteLine(berserkManga.Data.Status);
 
 
 // Send request for Hayao Miyazaki
-Person hayaoMiyazaki = jikan.GetPerson(1870).Result;
+var hayaoMiyazaki = awiat jikan.GetPersonAsync(1870);
 
-// List Miyazaki anime on output
-foreach (var staffPosition in hayaoMiyazaki.AnimeStaffPositions)
-{
-    Console.WriteLine("Anime: " + staffPosition.Anime.Name + ", role: " + staffPosition.Role);
-}
+// Output -> "宮崎"
+Console.WriteLine(hayaoMiyazaki.Data.FamilyName);
 
 
 // Send request for Lain Iwakura
-Character lainIwakura = jikan.GetCharacter(2219).Result;
+var lainIwakura = await jikan.GetCharacterAsync(2219);
+
+
+// Output -> "https://myanimelist.net/character/2219/Lain_Iwakura"
+Console.WriteLine(lainIwakura.Data.Url);
+
+var lainVA = await jikan.GetCharacterAnimeAsync(2219);
 
 // List Lain's voice actresses with their respective languages
-foreach (var voiceActor in lainIwakura.VoiceActors)
+foreach (var entry in lainVA)
 {
-    Console.WriteLine("Name: " + voiceActor.Name + ", language: " + voiceActor.Language);
+    Console.WriteLine("Name: " + entry.Person.Name + ", language: " + entry.Language);
 }
+
+var lainAnime = await jikan.GetCharacterAnimeAsync(2219);
 
 // List all anime in which Lain appeared
-foreach (var anime in lainIwakura.Animeography)
+foreach (var entry in lainAnime)
 {
-    Console.WriteLine("Title: " + anime.Name);
+    Console.WriteLine("Title: " + entry.Anime.Title);
 }
-```
-
-## VB.NET
-
-```vbnet
-Dim jikan As Jikan
-
-' Initialize JikanWrapper
-jikan = New Jikan(True)
-
-' Send request for "Cowboy Bebop" anime
-Dim cowboyBebop = jikan.GetAnime(1).Result
-
-' Output -> "Cowboy Bebop"
-Console.WriteLine(cowboyBebop.Title)
-' Output -> "TV"
-Console.WriteLine(cowboyBebop.Type)
-'Output -> "R - 17+ (violence & profanity)"
-Console.WriteLine(cowboyBebop.Rating)
-
-
-' Send request for "Berserk" manga
-Dim berserkManga = jikan.GetManga(2).Result
-
-' Output -> "Berserk"
-Console.WriteLine(berserkManga.Title)
-' Output -> "Publishing"
-Console.WriteLine(berserkManga.Status)
-
-' Send request for Hayao Miyazaki
-Dim hayaoMiyazaki = jikan.GetPerson(1870).Result
-
-' List Miyazaki anime on output
-For Each staffPosition In hayaoMiyazaki.AnimeStaffPositions
-    Console.WriteLine("Anime: " + staffPosition.Anime.Name + ", role: " + staffPosition.Role)
-Next
-
-
-' Send request for Lain Iwakura
-Dim lainIwakura = jikan.GetCharacter(2219).Result
-
-' List Lain's voice actresses with their respective languages
-For Each voiceActor In lainIwakura.VoiceActors
-    Console.WriteLine("Name: " + voiceActor.Name + ", language: " + voiceActor.Language)
-Next
-
-' List all anime in which Lain appeared
-For Each anime In lainIwakura.Animeography
-    Console.WriteLine("Title: " + anime.Name)
-Next
 ```
