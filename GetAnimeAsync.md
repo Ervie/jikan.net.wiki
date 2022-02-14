@@ -17,16 +17,16 @@ Return anime with given MAL id. This method parses item data by ID from ``https:
 // Initialize JikanWrapper
 IJikan jikan = new Jikan();
 // Send request for "Cowboy Bebop" anime
-Anime cowboyBebop = await jikan.GetAnime(1);
+var cowboyBebop = await jikan.GetAnimeAsync(1);
 
 // Output -> "Cowboy Bebop"
-Console.WriteLine(cowboyBebop.Title);
+Console.WriteLine(cowboyBebop.Data.Title);
 // Output -> "TV"
-Console.WriteLine(cowboyBebop.Type);
+Console.WriteLine(cowboyBebop.Data.Type);
 // Output -> "R - 17+ (violence & profanity)"
-Console.WriteLine(cowboyBebop.Rating);
+Console.WriteLine(cowboyBebop.Data.Rating);
 ```
 
 ## Anime Object Properties
 
-`GetAnime` request return an <a href="https://github.com/Ervie/jikan.net/wiki/Anime">Anime</a> object. Check schema page for <a href="https://github.com/Ervie/jikan.net/wiki/Anime">more details</a>.
+`GetAnimeAsync` request return an <a href="https://github.com/Ervie/jikan.net/wiki/Anime">Anime</a> object. Check schema page for <a href="https://github.com/Ervie/jikan.net/wiki/Anime">more details</a>.
