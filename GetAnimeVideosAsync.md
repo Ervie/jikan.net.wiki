@@ -1,10 +1,10 @@
-## GetAnimeVideos
+## GetAnimeVideosAsync
 
 Returns collections of videos related to anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/video``
 
 ### Parameters
 
-#### GetAnimeVideos(`Int64` id)
+#### GetAnimeVideosAsync(`Int64` id)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -18,16 +18,16 @@ Returns collections of videos related to anime with given MAL id. This method pa
 IJikan jikan = new Jikan(true);
 
 // Send request for episodes of "Cowboy Bebop" videos
-AnimeVideos videos = jikan.GetAnimeVideos(1).Result;
+var videos = await jikan.GetAnimeVideosAsync(1);
 
 // Print each episode video title
-foreach (var episode in videos.EpisodeVideos)
+foreach (var episode in videos.Data.EpisodeVideos)
 {
 	Console.WriteLine("Episode " + episode.NumberedTitle + ": " + episode.Title);
 }
 
 // Print each promo video title
-foreach (var promo in videos.PromoVideos)
+foreach (var promo in videos.Data.PromoVideos)
 {
 	Console.WriteLine(promo.Title);
 }
@@ -35,9 +35,4 @@ foreach (var promo in videos.PromoVideos)
 
 ## AnimeVideos Object Properties
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `ICollection<EpisodeVideo>` | EpisodeVideos | Anime's related episode videos URLs. | 
-| `ICollection<PromoVideo>` | PromoVideos | Anime's related promo videos URLs. | 
-
-To check sub classes schema, go to <a href=PromoVideo>PromoVideo</a> and <a href=EpisodeVideo>EpisodeVideo</a> pages.
+`GetAnimeVideosAsync` request returns an object of <a href="https://github.com/Ervie/jikan.net/wiki/AnimeVideos">AnimeVideos</a> type.
