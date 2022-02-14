@@ -19,11 +19,11 @@ Welcome to the jikan.net wiki!
 - <a href="GetAnimeMoreInfoAsync">GetAnimeMoreInfoAsync</a>
 - <a href="GetAnimeNewsAsync">GetAnimeNewsAsync</a>
 - <a href="GetAnimePicturesAsync">GetAnimePicturesAsync</a>
-- <a href="GetAnimeRecommendations">GetAnimeRecommendations</a>
-- <a href="GetAnimeReviews">GetAnimeReviews</a>
-- <a href="GetAnimeStatistics">GetAnimeStatistics</a>
-- <a href="GetAnimeUserUpdates">GetAnimeUserUpdates</a>
-- <a href="GetAnimeVideos">GetAnimeVideos</a>
+- <a href="GetAnimeRecommendationsAsync">GetAnimeRecommendationsAsync</a>
+- <a href="GetAnimeReviewsAsync">GetAnimeReviewsAsync</a>
+- <a href="GetAnimeStatisticsAsync">GetAnimeStatisticsAsync</a>
+- <a href="GetAnimeUserUpdatesAsync">GetAnimeUserUpdatesAsync</a>
+- <a href="GetAnimeVideosAsync">GetAnimeVideosAsync</a>
 
 ### Characters
 
