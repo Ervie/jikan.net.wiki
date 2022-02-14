@@ -11,9 +11,10 @@ Welcome to the jikan.net wiki!
 
 ### Anime
 
-- <a href="GetAnime">GetAnime</a>
-- <a href="GetAnimeEpisodes">GetAnimeEpisodes</a>
-- <a href="GetAnimeCharactersStaff">GetAnimeCharactersStaff</a>
+- <a href="GetAnimeAsync">GetAnimeAsync</a>
+- <a href="GetAnimeEpisodesAsync">GetAnimeEpisodesAsync</a>
+- <a href="GetAnimeCharactersAsync">GetAnimeCharactersAsync</a>
+- <a href="GetAnimeStaffAsync">GetAnimeStaffAsync</a>
 - <a href="GetAnimeForumTopics">GetAnimeForumTopics</a>
 - <a href="GetAnimeMoreInfo">GetAnimeMoreInfo</a>
 - <a href="GetAnimeNews">GetAnimeNews</a>
