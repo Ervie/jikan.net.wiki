@@ -18,10 +18,10 @@
 - <a href="GetAnimeEpisodesAsync">GetAnimeEpisodesAsync</a>
 - <a href="GetAnimeCharactersAsync">GetAnimeCharactersAsync</a>
 - <a href="GetAnimeStaffAsync">GetAnimeStaffAsync</a>
-- <a href="GetAnimeForumTopics">GetAnimeForumTopics</a>
-- <a href="GetAnimeMoreInfo">GetAnimeMoreInfo</a>
-- <a href="GetAnimeNews">GetAnimeNews</a>
-- <a href="GetAnimePictures">GetAnimePictures</a>
+- <a href="GetAnimeForumTopicsAsync">GetAnimeForumTopicsAsync</a>
+- <a href="GetAnimeMoreInfoAsync">GetAnimeMoreInfoAsync</a>
+- <a href="GetAnimeNewsAsync">GetAnimeNewsAsync</a>
+- <a href="GetAnimePicturesAsync">GetAnimePicturesAsync</a>
 - <a href="GetAnimeRecommendations">GetAnimeRecommendations</a>
 - <a href="GetAnimeReviews">GetAnimeReviews</a>
 - <a href="GetAnimeStatistics">GetAnimeStatistics</a>
