@@ -1,10 +1,10 @@
-## GetAnimeStatistics
+## GetAnimeStatisticsAsync
 
 Returns statistics related to anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/stats``
 
 ### Parameters
 
-#### GetAnimeStatistics(`Int64` id)
+#### GetAnimeStatisticsAsync(`Int64` id)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -18,7 +18,7 @@ Returns statistics related to anime with given MAL id. This method parses item d
 IJikan jikan = new Jikan(true);
 
 // Send request for episodes of "Cowboy Bebop" statistics
-AnimeStats stats = jikan.GetAnimeStatistics(1).Result;
+var stats = var jikan.GetAnimeStatisticsAsync(1);
 
 // Print statistics to output.
 Console.WriteLine("Comppleted by " + stats.Completed + " users");
@@ -26,7 +26,7 @@ Console.WriteLine("Being watched by " + stats.Watching + " users");
 Console.WriteLine("Dropped by " + stats.Dropped + " users");
 ```
 
-## AnimeStats Object Properties
+## AnimeStatistics Object Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
