@@ -1,10 +1,10 @@
-## GetAnimeNews
+## GetAnimeNewsAsync
 
 Returns collections of news related to anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/news``
 
 ### Parameters
 
-#### GetAnimeNews(`Int64` id)
+#### GetAnimeNewsAsync(`Int64` id)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -15,10 +15,10 @@ Returns collections of news related to anime with given MAL id. This method pars
 
 ```csharp
 // Send request for episodes of "Cowboy Bebop" pictures
-AnimeNews news = await jikan.GetAnimeNews(1);
+var news = await jikan.GetAnimeNewsAsync(1);
 
 // Print date of each news
-foreach (News newsEntry in news.News)
+foreach (var newsEntry in news.Data)
 {
 	Console.WriteLine(newsEntry.Date);
 }
@@ -26,8 +26,4 @@ foreach (News newsEntry in news.News)
 
 ## AnimeNews Object Properties
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `ICollection<News>` | News | News related to anime. | 
-
-To check `News` class schema click <a href="News">here</a>.
+This method return a collection of <a href="https://github.com/Ervie/jikan.net/wiki/News">News</a> objects.
