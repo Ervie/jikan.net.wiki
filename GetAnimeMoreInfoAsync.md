@@ -1,10 +1,10 @@
-## GetAnimeMoreInfo
+## GetAnimeMoreInfoAsync
 
 Returns additional information related to anime with given MAL id. This method parses item data by ID from ``https://myanimelist.net/anime/{id}/moreinfo`` (if exist).
 
 ### Parameters
 
-#### GetAnimeMoreInfo(`Int64` id)
+#### GetAnimeMoreInfoAsync(`Int64` id)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -17,16 +17,12 @@ Returns additional information related to anime with given MAL id. This method p
 IJikan jikan = new Jikan();
 
 // Send request for more info of "Cowboy Bebop"
-MoreInfo moreInfo = await jikan.GetAnimeMoreInfo(1);
+var moreInfo = await jikan.GetAnimeMoreInfoAsync(1);
 
 // Output -> "Suggested Order..."
-Console.WriteLine("Additional info:" + moreInfo.Info);
+Console.WriteLine("Additional info:" + moreInfo.Data.Info);
 ```
 
 ## MoreInfo Object Properties
 
-`GetAnimeMoreInfo` request return an <a href="https://github.com/Ervie/jikan.net/wiki/MoreInfo ">MoreInfo </a> object. Schema:
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | Info | Extra information stored in "more info" tab. | 
+`GetAnimeMoreInfoAsync` request return an <a href="https://github.com/Ervie/jikan.net/wiki/MoreInfo">MoreInfo </a> object. Schema:
