@@ -1,10 +1,10 @@
-## GetMangaMoreInfo
+## GetMangaMoreInfoAsync
 
 Returns additional information related to manga with given MAL id. This method parses item data by ID from ``https://myanimelist.net/manga/{id}/moreinfo`` (if exist).
 
 ### Parameters
 
-#### GetMangaMoreInfo(`Int64` id)
+#### GetMangaMoreInfoAsync(`Int64` id)
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -14,10 +14,10 @@ Returns additional information related to manga with given MAL id. This method p
 
 ```csharp
 // Initialize JikanWrapper
-IJikan jikan = new Jikan();
+var jikan = new Jikan();
 
 // Send request for more info of "Berserk" manga.
-MoreInfo berserkMoreInfo = await jikan.GetMangaMoreInfo(2);
+var berserkMoreInfo = await jikan.GetMangaMoreInfoAsync(2);
 
 // Output -> "Berserk: The Prototype (1988)"
 Console.WriteLine("Additional info:" + moreInfo.Info);
@@ -25,8 +25,4 @@ Console.WriteLine("Additional info:" + moreInfo.Info);
 
 ## MoreInfo Object Properties
 
-`GetMangaMoreInfo` request return an <a href="https://github.com/Ervie/jikan.net/wiki/MoreInfo ">MoreInfo </a> object. Schema:
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | Info | Extra information stored in "more info" tab. | 
+`GetMangaMoreInfoAsync` request return an <a href="https://github.com/Ervie/jikan.net/wiki/MoreInfo">MoreInfo </a> object.
