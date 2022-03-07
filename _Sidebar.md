@@ -40,13 +40,13 @@
 
 ### Manga
 
-- <a href="GetManga">GetManga</a>
-- <a href="GetMangaCharacters">GetMangaCharacters</a>
-- <a href="GetMangaForumTopics">GetMangaForumTopics</a>
-- <a href="GetMangaMoreInfo">GetMangaMoreInfo</a>
-- <a href="GetMangaNews">GetMangaNews</a>
-- <a href="GetMangaPictures">GetMangaPictures</a>
-- <a href="GetMangaRecommendations">GetMangaRecommendations</a>
+- <a href="GetMangaAsync">GetMangaAsync</a>
+- <a href="GetMangaCharactersAsync">GetMangaCharactersAsync</a>
+- <a href="GetMangaForumTopicsAsync">GetMangaForumTopicsAsync</a>
+- <a href="GetMangaMoreInfoAsync">GetMangaMoreInfoAsync</a>
+- <a href="GetMangaNewsAsync">GetMangaNewsAsync</a>
+- <a href="GetMangaPicturesAsync">GetMangaPicturesAsync</a>
+- <a href="GetMangaRecommendationsAsync">GetMangaRecommendationsAsync</a>
 - <a href="GetMangaReviews">GetMangaReviews</a>
 - <a href="GetMangaStatistics">GetMangaStatistics</a>
 - <a href="GetMangaUserUpdates">GetMangaUserUpdates</a>
