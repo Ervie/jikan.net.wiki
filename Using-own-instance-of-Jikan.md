@@ -8,9 +8,13 @@ IJikan jikanClient;
 // Uses default endpoint
 jikanClient = new Jikan();
 
-//In both cases, client uses custom endpoint
+// 
+var httpClient = new HttpClient {BaseAddress = new Uri("<url_to_your_instance>")};
+jikanClient = new Jikan(new JikanClientConfiguration { SuppressException = false }, client)
+
+// Older way of defining own endpoint, client uses custom endpoint via configuration - will be removed in version 2.3.0
 var jikanConfig = new JikanClientConfiguration { Endpoint = "<url_to_your_instance>" };
-var jikan = new Jikan(jikanConfig);
+jikanClient = new Jikan(jikanConfig);
 ```
 
 Before applying your own Jikan REST API endpoint to jikan.net library, it's best to check if your instance is working properly. This can be checked through sending simple request via web browser, for example pasting `<url_to_your_instance>/anime/1` to search bar.
