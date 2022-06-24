@@ -76,3 +76,14 @@ var services = new ServiceCollection()
     .AddSingleton<IJikan, Jikan>()
     .BuildServiceProvider();
 ```
+
+You can use  HttpClientFactory pattern to inject your own http client to Jikan instance:
+
+```csharp
+services.AddHttpClient<IJikan, Jikan>(client => {
+  client.Timeout = TimeSpan.FromSeconds(10);
+  client.BaseAddress = new Uri(/* your endpoint */)
+});
+```
+
+Read for more benefits https://docs.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/use-httpclientfactory-to-implement-resilient-http-requests
