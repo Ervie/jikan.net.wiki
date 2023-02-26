@@ -1,11 +1,11 @@
-There have been reports about using Jikan.Net with Winfors. For example, a code below should be executed during loading Form:
+There have been reports about using Jikan.Net with Winforms. For example, a code below should be executed during loading Form:
 
 ```csharp
 private void Form1_Load(object sender, EventArgs e)
 {
     IJikan jikan = new Jikan();
 
-    var animeTest = jikan.GetAnime(1).Result;
+    var animeTest = jikan.GetAnimeAsync(1).Result;
 
     this.label1.Text = animeTest.Title;
 }
@@ -22,10 +22,13 @@ private async void Form1_Load(object sender, EventArgs e)
 {
     IJikan jikan = new Jikan();
 
-    var animeTest = await jikan.GetAnime(1);
+    var animeTest = await jikan.GetAnimeAsync(1);
 
     this.label1.Text = animeTest.Title;
 }
 ```
 
 Our label in form will now display "Cowboy Bebop" shortly after loading.
+
+
+Very similar case has been reported for .NET MAUI platform
