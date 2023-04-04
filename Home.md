@@ -4,6 +4,8 @@ Welcome to the jikan.net wiki!
 
 <a href="Using-own-instance-of-Jikan">Using own instance of Jikan</a>
 
+<a href="Rate-Limiting">Rate Limiting</a>
+
 <a href="Migrating-from-1.x-to-2.0">Migrating to version 2.0</a>
 ## Available methods
 
