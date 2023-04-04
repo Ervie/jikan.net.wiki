@@ -8,6 +8,8 @@
 
 <a href="Migrating-from-1.x-to-2.0">Migrating to version 2.0</a>
 
+<a href="Rate-Limiting">Rate limiting</a>
+
 <a href="Issue-with-Winforms">Winforms issue</a>
 
 ## Methods
