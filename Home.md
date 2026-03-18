@@ -1,4 +1,10 @@
-Welcome to the jikan.net wiki!
+<h2>Welcome to the jikan.net wiki!</h2>
+
+<h3>Important - current documentation is for versions 1.x of library and is largely obsolete (although most of the endpoints overlaps). The newer version of documentation is now part of the repository under docs</h3>
+
+[Link to docs](https://github.com/Ervie/jikan.net/tree/master/docs)
+
+## Old (v1) documentation
 
 <a href="Getting-Started">Getting started</a>
 
@@ -8,8 +14,6 @@ Welcome to the jikan.net wiki!
 
 <a href="Migrating-from-1.x-to-2.0">Migrating to version 2.0</a>
 ## Available methods
-
-**Important - current documentation is for versions 1.x of library and is largely obsolete (although most of the endpoints overlaps). It will be, step by step updated to newest version.**
 
 ### Anime
 
